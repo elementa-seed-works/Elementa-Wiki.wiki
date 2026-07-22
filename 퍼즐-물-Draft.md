@@ -1,12 +1,12 @@
-# [퍼즐] 물
+# [퍼즐] 물 (Draft)
 
 생성일: 2026년 7월 15일 오전 10:16
-상위 항목: [기획](기획)
+상위 항목: [4-3. 물의 방](4-3.-물의-방)
 하위 항목: [물 상세 명세 (Draft)](물-상세-명세-Draft)
 
 ---
 
-![image.png](images/gihoek-peojeul-mul-image.png)
+![image.png](images/peojeul-mul-Draft-image.png)
 
 > #### Stage 1. 잃어버린 한 방울
 >
@@ -90,7 +90,7 @@
 > 잠들어 있던 물의 정령이 깨어나고 원소판을 얻게 된다.
 
 
-![image.png](images/gihoek-peojeul-mul-image-1.png)
+![image.png](images/peojeul-mul-Draft-image-1.png)
 
 > #### 퍼즐 설명
 >
