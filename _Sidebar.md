@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>88</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>94</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -36,8 +36,9 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="스크럼-공유">📃 스크럼 공유</a> <sup>1</sup></summary>
+<summary><a href="스크럼-공유">📃 스크럼 공유</a> <sup>2</sup></summary>
 <ul type="none">
+<li>&emsp;<a href="컨셉-아트-이미지-생성-프롬프트-1">📃 컨셉 아트 이미지 생성 프롬프트 (1)</a></li>
 <li>&emsp;<a href="빛의-방-공유-영상">📃 빛의 방 공유 영상</a></li>
 </ul>
 </details></li>
@@ -52,7 +53,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>59</sup></summary>
+<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>62</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1.-게임-PRD">🌱 1. 게임 PRD</a> <sup>8</sup></summary>
@@ -92,7 +93,7 @@
 </details></li>
 <li>&emsp;<a href="3.-캐릭터">🌱 3. 캐릭터</a></li>
 <li><details>
-<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>14</sup></summary>
+<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>17</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="4-1.-중앙-홀-튜토리얼">📃 4-1. 중앙 홀 (튜토리얼)</a></li>
 <li><details>
@@ -103,12 +104,15 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>4</sup></summary>
+<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>7</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="상세-명세-3">✨ 상세 명세</a></li>
 <li>&emsp;<a href="퍼즐-빛">✨ [퍼즐] 빛</a></li>
 <li>&emsp;<a href="참고-레이저-원리">[참고] 레이저 원리</a></li>
 <li>&emsp;<a href="상세-명세-ver2">상세 명세 ver2</a></li>
+<li>&emsp;<a href="상세-명세-ver3">상세 명세 ver3</a></li>
+<li>&emsp;<a href="상세-명세-ver4">상세 명세 ver4</a></li>
+<li>&emsp;<a href="상세-명세-ver-5-Full">상세 명세 ver 5 - Full</a></li>
 </ul>
 </details></li>
 <li><details>
@@ -204,6 +208,12 @@
 </ul>
 </details></li>
 <li>&emsp;<a href="팀-명-프로젝트-명-팀원-구성">📃 팀 명/프로젝트 명/팀원 구성</a></li>
+<li><details>
+<summary><a href="프롬프트-공유">📃 프롬프트 공유</a> <sup>1</sup></summary>
+<ul type="none">
+<li>&emsp;<a href="이미지-생성-프롬프트">📃 이미지 생성 프롬프트</a></li>
+</ul>
+</details></li>
 </ul>
 </details>
 <details open>
