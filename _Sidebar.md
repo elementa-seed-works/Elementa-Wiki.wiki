@@ -53,7 +53,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>62</sup></summary>
+<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>61</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1.-게임-PRD">🌱 1. 게임 PRD</a> <sup>8</sup></summary>
@@ -93,7 +93,7 @@
 </details></li>
 <li>&emsp;<a href="3.-캐릭터">🌱 3. 캐릭터</a></li>
 <li><details>
-<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>17</sup></summary>
+<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>16</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="4-1.-중앙-홀-튜토리얼">📃 4-1. 중앙 홀 (튜토리얼)</a></li>
 <li><details>
@@ -104,15 +104,14 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>7</sup></summary>
+<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>6</sup></summary>
 <ul type="none">
-<li>&emsp;<a href="상세-명세-3">✨ 상세 명세</a></li>
 <li>&emsp;<a href="퍼즐-빛">✨ [퍼즐] 빛</a></li>
+<li>&emsp;<a href="상세-명세-ver-1-Legacy">✨ 상세 명세 ver 1 (Legacy)</a></li>
 <li>&emsp;<a href="참고-레이저-원리">[참고] 레이저 원리</a></li>
-<li>&emsp;<a href="상세-명세-ver2">상세 명세 ver2</a></li>
-<li>&emsp;<a href="상세-명세-ver3">상세 명세 ver3</a></li>
+<li>&emsp;<a href="상세-명세-ver-6-Full">상세 명세 ver 6 - Full</a></li>
 <li>&emsp;<a href="상세-명세-ver4">상세 명세 ver4</a></li>
-<li>&emsp;<a href="상세-명세-ver-5-Full">상세 명세 ver 5 - Full</a></li>
+<li>&emsp;<a href="요소-묘사-모음">요소 묘사 모음</a></li>
 </ul>
 </details></li>
 <li><details>
@@ -180,7 +179,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="자료-조사">📃 자료 조사</a> <sup>5</sup></summary>
+<summary><a href="자료-조사">📃 자료 조사</a> <sup>6</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="Assets">📃 Assets</a> <sup>1</sup></summary>
@@ -191,6 +190,7 @@
 <li>&emsp;<a href="Unity-MCP">📃 Unity MCP</a></li>
 <li>&emsp;<a href="기술-스택">📃 기술 스택</a></li>
 <li>&emsp;<a href="Assets-2">📃 Assets (2)</a></li>
+<li>&emsp;<a href="Blender-MCP">📃 Blender MCP</a></li>
 </ul>
 </details></li>
 <li><details>
