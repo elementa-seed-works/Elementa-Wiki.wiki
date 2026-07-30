@@ -116,7 +116,7 @@
 <li>&emsp;<a href="에셋-묘사-ver1-Nano-Banana-프롬프트-용">에셋 묘사 ver1 - Nano Banana 프롬프트 용</a></li>
 <li>&emsp;<a href="에셋-묘사-ver2">에셋 묘사 ver2</a></li>
 <li>&emsp;<a href="에셋-묘사-ver3">에셋 묘사 ver3</a></li>
-<li>&emsp;<a href="에셋-묘사-ver3-Nano-banana-프롬프트-용">에셋 묘사 ver3- Nano banana 프롬프트 용</a></li>
+<li>&emsp;<a href="ver3-Nano-banana-2-—-프롬프트">ver3 (Nano banana 2) — 프롬프트</a></li>
 </ul>
 </details></li>
 <li><details>
