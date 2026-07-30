@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>96</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>99</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -53,7 +53,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>63</sup></summary>
+<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>66</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1.-게임-PRD">🌱 1. 게임 PRD</a> <sup>8</sup></summary>
@@ -93,7 +93,7 @@
 </details></li>
 <li>&emsp;<a href="3.-캐릭터">🌱 3. 캐릭터</a></li>
 <li><details>
-<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>18</sup></summary>
+<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>21</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="4-1.-중앙-홀-튜토리얼">📃 4-1. 중앙 홀 (튜토리얼)</a></li>
 <li><details>
@@ -104,16 +104,19 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>8</sup></summary>
+<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>11</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="퍼즐-빛">✨ [퍼즐] 빛</a></li>
 <li>&emsp;<a href="상세-명세-ver-1-Legacy">✨ 상세 명세 ver 1 (Legacy)</a></li>
 <li>&emsp;<a href="참고-레이저-원리">[참고] 레이저 원리</a></li>
-<li>&emsp;<a href="상세-명세-ver-6-Full">상세 명세 ver 6 - Full</a></li>
-<li>&emsp;<a href="상세-명세-ver4">상세 명세 ver4</a></li>
-<li>&emsp;<a href="요소-묘사-모음">요소 묘사 모음</a></li>
-<li>&emsp;<a href="컨셉-아트-모음">컨셉 아트 모음</a></li>
-<li>&emsp;<a href="요소-묘사-모음-Gemini">요소 묘사 모음 - Gemini</a></li>
+<li>&emsp;<a href="상세-명세-ver-2-Stage-1">상세 명세 ver 2 - Stage 1</a></li>
+<li>&emsp;<a href="상세-명세-ver-2-Stage-2">상세 명세 ver 2 - Stage 2</a></li>
+<li>&emsp;<a href="에셋-묘사-ver-1">에셋 묘사 ver 1</a></li>
+<li>&emsp;<a href="에셋-묘사-ver1-컨셉-아트-모음">에셋 묘사 ver1 - 컨셉 아트 모음</a></li>
+<li>&emsp;<a href="에셋-묘사-ver1-Nano-Banana-프롬프트-용">에셋 묘사 ver1 - Nano Banana 프롬프트 용</a></li>
+<li>&emsp;<a href="에셋-묘사-ver2">에셋 묘사 ver2</a></li>
+<li>&emsp;<a href="에셋-묘사-ver3">에셋 묘사 ver3</a></li>
+<li>&emsp;<a href="에셋-묘사-ver3-Nano-banana-프롬프트-용">에셋 묘사 ver3- Nano banana 프롬프트 용</a></li>
 </ul>
 </details></li>
 <li><details>
