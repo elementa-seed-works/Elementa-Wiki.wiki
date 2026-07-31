@@ -519,6 +519,26 @@ Six brass cylinders stand upright on the plank, evenly spaced 0.63 m apart. Each
 Everything else is unchanged: dark oak plank 3.8 m long on two triangular brackets, backboard behind, brass nameplate centred high on the backboard, and a two-line parchment label 22 by 9 cm pinned under each cylinder, legibly readable, bold name above at 2.2 cm cap height and one line of description below at 1.4 cm. Write the labels in Korean Hangul.
 ```
 
+## **B-6. 재료 선반 벽 (전경)**
+
+```python
+A wide view of one curved wall inside a small domed workshop, seen from the middle of the room at standing eye height (1.6 m). The room is 10 m across with 4 m walls of pale sandstone block (#C9B896), rough surfaced with shallow joints. There are no windows. Overall illumination is very low - deep shadow, the ceiling lost in darkness.
+
+THE WALL IS ONLY HALF FILLED. Two long wooden shelves hang low on the curved wall. Their planks sit at 1.1 m and their backboards end at 2.0 m. Above that line the sandstone rises bare and empty all the way to the 4 m wall top, swallowed by shadow. This emptiness above is important - it is the opposite of the facing wall, which is packed floor to ceiling with bookshelves.
+
+THE TWO SHELVES SIT AT DIFFERENT ANGLES. Each straight plank is a chord across the curved wall, 3.8 m long and 0.45 m deep, spanning roughly 45 degrees of the curve. They are not aligned with each other, so from this viewpoint one is seen nearly face on and the other turns away into perspective. Dark oak (#4A3826), plank 4 cm thick, each carried from below by two triangular brackets. A backboard stands behind each plank from 0.8 m to 2.0 m. Between the two shelves a stretch of bare wall is left, with a single small wall lamp on it giving weak amber light (#FFB35C) over about a 2.5 m radius.
+
+BRIGHTNESS ASYMMETRY IS THE POINT OF THIS SHOT. On the nearer shelf lie six crystal rods, about 22 cm each, laid flat and evenly spaced 0.63 m apart. They do not glow. They only catch the amber wall lamp from the side, so this shelf reads dark - dark wood, dark objects. On the farther shelf stand six upright brass cylinders (#A8823C, darkened, verdigris in the recesses), about 20 cm tall, each with a small glass window in its side. Six different coloured lights bleed out of those windows - green, blue, violet, orange, white, dim grey-green. These six points are THE BRIGHTEST THING IN THE ROOM and the eye goes to them first. They cast small coloured pools on the plank and faint coloured light onto the sandstone behind.
+
+Centred high on each backboard hangs a brass nameplate, 40 cm wide and 12 cm tall, its engraved lettering glowing very faintly.
+
+Under every object, on the front face of each plank, is pinned a small parchment label (#E8DCC0), 22 cm wide by 9 cm tall, edges frayed. At this viewing distance the lettering is NOT readable and must not be attempted - render each label as a pale rectangle with faint indistinct strokes. Twelve of them, six per shelf at even spacing, so they read as two rhythmic rows of pale marks running along the wall. Do not write legible text anywhere in this image.
+
+AGE AND DUST. A thin film of dust on the plank tops, wiped clean only in the spots where objects have been picked up and set down, exposing the oak grain there. Dust left undisturbed in the shadow behind the backboards and beneath the brackets. At least 1.2 m of clear floor in front of the shelves.
+
+Style: stylized hand-painted game concept art for VR, not photoreal. Simple readable silhouettes, forms slightly exaggerated and solid, all surfaces matte with faint brush texture. Warm ivory and brass dominate; the coloured cylinder lights are the only saturated colour. Dim but never black - the sandstone must still read as pale warm stone in shadow, never grey or muddy. No cyberpunk or sci-fi elements, no neon glow, no human figures, no religious symbols.
+```
+
 ## B-11. 증폭 장치 — 빈 상태 — 화면비 16:9
 
 ```javascript
