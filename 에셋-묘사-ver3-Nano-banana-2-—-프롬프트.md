@@ -1,10 +1,10 @@
-[🏠 Home](Home) › [📑 Wiki](Wiki) › [🌳 엘리멘타 PRD](엘리멘타-PRD) › [🌱 4. 스테이지](4.-스테이지) › [✨ 4-2. 빛의 방](4-2.-빛의-방) › **ver3 (Nano banana 2) — 프롬프트**
+[🏠 Home](Home) › [📑 Wiki](Wiki) › [🌳 엘리멘타 PRD](엘리멘타-PRD) › [🌱 4. 스테이지](4.-스테이지) › [✨ 4-2. 빛의 방](4-2.-빛의-방) › **✨ ✅ 에셋 묘사 ver3 (Nano banana 2) — 프롬프트**
 
-# ver3 (Nano banana 2) — 프롬프트
+# ✨ ✅ 에셋 묘사 ver3 (Nano banana 2) — 프롬프트
 
 # 빛의 방 — Nano Banana 2 프롬프트
 
-[요소 묘사 ver3](에셋-묘사-ver3)의 묘사를 Nano Banana 2(Gemini 이미지 모델)에 맞춰 옮긴 것이다. SDXL용 프롬프트와 작성 방식이 다르다.
+[요소 묘사 ver3](에셋-묘사-ver3-Final)의 묘사를 Nano Banana 2(Gemini 이미지 모델)에 맞춰 옮긴 것이다. SDXL용 프롬프트와 작성 방식이 다르다.
 
 ## SDXL용과 무엇이 다른가
 
