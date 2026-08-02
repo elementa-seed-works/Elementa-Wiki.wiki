@@ -1,1 +1,1 @@
-<sub>📖 <b>Elementa Wiki</b> · Notion 에서 자동 동기화 (2026-08-02 07:43 UTC) · 원본은 <a href="https://app.notion.com/p/Main-3ab35566982b80a09a8ce9d306179d2f">Notion</a> 에서 편집 · 위키에서 직접 고친 내용은 다음 동기화 때 사라집니다.</sub>
+<sub>📖 <b>Elementa Wiki</b> · Notion 에서 자동 동기화 (2026-08-02 10:10 UTC) · 원본은 <a href="https://app.notion.com/p/Main-3ab35566982b80a09a8ce9d306179d2f">Notion</a> 에서 편집 · 위키에서 직접 고친 내용은 다음 동기화 때 사라집니다.</sub>
