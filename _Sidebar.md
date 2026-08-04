@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>101</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>94</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -53,7 +53,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>68</sup></summary>
+<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>61</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1.-게임-PRD">🌱 1. 게임 PRD</a> <sup>8</sup></summary>
@@ -69,20 +69,9 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="2.-세계관-스토리">🌱 2. 세계관&amp;스토리</a> <sup>10</sup></summary>
+<summary><a href="2.-세계관-스토리">🌱 2. 세계관&amp;스토리</a> <sup>3</sup></summary>
 <ul type="none">
-<li><details>
-<summary><a href="2-1.-세계관">📔 2-1. 세계관</a> <sup>7</sup></summary>
-<ul type="none">
-<li>&emsp;<a href="1.-세상의-시작">📗 1. 세상의 시작</a></li>
-<li>&emsp;<a href="2.-인간의-시대">📗 2. 인간의 시대</a></li>
-<li>&emsp;<a href="3.-봉인되는-원소들">📗 3. 봉인되는 원소들</a></li>
-<li>&emsp;<a href="4.-소멸하는-엘리멘타-종족">📗 4. 소멸하는 엘리멘타 종족</a></li>
-<li>&emsp;<a href="5.-대붕괴">📗 5. 대붕괴</a></li>
-<li>&emsp;<a href="6.-세계수의-선택">📗 6. 세계수의 선택</a></li>
-<li>&emsp;<a href="세계관-전체">📔 세계관 전체</a></li>
-</ul>
-</details></li>
+<li>&emsp;<a href="2-1.-세계관">📔 2-1. 세계관</a></li>
 <li><details>
 <summary><a href="2-2.-게임-진행">📔 2-2. 게임 진행</a> <sup>1</sup></summary>
 <ul type="none">
@@ -224,8 +213,9 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="회의록">📝 회의록</a></b> <sup>7</sup></summary>
+<summary><b><a href="회의록">📝 회의록</a></b> <sup>8</sup></summary>
 <ul type="none">
+<li>&emsp;<a href="2026.08.04-화요일">👣 2026.08.04 화요일</a></li>
 <li>&emsp;<a href="2026.07.21-화요일">👣 2026.07.21 화요일</a></li>
 <li>&emsp;<a href="2026.07.05-일요일">👣 2026.07.05 일요일</a></li>
 <li>&emsp;<a href="2026.06.27-토요일">👣 2026.06.27 토요일</a></li>
