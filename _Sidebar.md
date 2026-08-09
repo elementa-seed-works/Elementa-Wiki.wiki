@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>101</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>102</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -221,6 +221,7 @@
 <li>&emsp;<a href="이미지-생성-프롬프트">📃 이미지 생성 프롬프트</a></li>
 </ul>
 </details></li>
+<li>&emsp;<a href="Untitled">📃 Untitled</a></li>
 </ul>
 </details>
 <details open>
