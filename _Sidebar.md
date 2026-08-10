@@ -119,7 +119,7 @@
 <li>&emsp;<a href="에셋-묘사-ver3-Final">✨ ✅ 에셋 묘사 ver3 (Final)</a></li>
 <li>&emsp;<a href="에셋-묘사-ver3-Nano-banana-2-—-프롬프트">✨ ✅ 에셋 묘사 ver3 (Nano banana 2) — 프롬프트</a></li>
 <li>&emsp;<a href="컨셉-아트">✨ ✅ 컨셉 아트</a></li>
-<li>&emsp;<a href="수정-계획">수정 계획</a></li>
+<li>&emsp;<a href="수정-계획">🛠️ 수정 계획</a></li>
 </ul>
 </details></li>
 <li><details>
