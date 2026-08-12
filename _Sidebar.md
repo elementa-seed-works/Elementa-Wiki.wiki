@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>103</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>107</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -222,7 +222,15 @@
 <li>&emsp;<a href="이미지-생성-프롬프트">📃 이미지 생성 프롬프트</a></li>
 </ul>
 </details></li>
-<li>&emsp;<a href="Untitled">📃 Untitled</a></li>
+<li><details>
+<summary><a href="QA">📃 QA</a> <sup>4</sup></summary>
+<ul type="none">
+<li>&emsp;<a href="1차-QA-정채원">📃 [1차 QA] 정채원</a></li>
+<li>&emsp;<a href="1차-QA-최지은">📃 [1차 QA] 최지은</a></li>
+<li>&emsp;<a href="1차-QA-엄지혜">📃 [1차 QA] 엄지혜</a></li>
+<li>&emsp;<a href="1차-QA-장하영">📃 [1차 QA] 장하영</a></li>
+</ul>
+</details></li>
 </ul>
 </details>
 <details open>
