@@ -17,14 +17,6 @@
 
 # 빛의 방
 
-- 텍스처 수정
-    - 맵에 있는 기둥(Pilaster_N)을 1/3개로 줄임. 그리고 해당 Pilaster 프리팹을 “Assets/Toby Fredson/Classic Columns/Prefabs/ClassicColumnC2.prefab” 으로 교체
-    - 맵의 벽 텍스처를 대리석 질감(Assets/Stylized Rock Pack - 8 styles, 3 shapes, LODs, PBR/Textures/plate_textures/tex_blank/plate_blank_BaseColor.png) 으로 입힘 → 근데 그냥 입히니까 너무 반복적인 패턴이 두드러져서 자연스럽게 입힐 수 있는 방법을 찾아야 함.
-    - 거울 받침대는 아래의 두 에셋을 사용
-        - 거울 받침대 기둥: Assets/Toby Fredson/Classic Columns/Prefabs/ClassicColumnBrokenE4.prefab
-        - 거울 받침대의 기둥 받침대: Assets/Toby Fredson/Classic Columns/Prefabs/ClassicColumnPartsD2.prefab
-    - 거울
-        - 메탈 표면:
 - 효과음을 추가해야 함.
     - 물건을 집었을 때
     - 거울을 선반에 장착했을 때
@@ -34,7 +26,6 @@
     - 연구소 문이 열리는 소리
     - 재료를 그냥 떨어트렸을 때 → 다른 물체와 충돌하는 소리
     - 재료를 장치에 끼웠을 때
-    -
 - 시네마 영상을 추가
     - 첫번째 퍼즐을 다 풀고난 후:
         1. 플레이어가 빛의 정령(맵 중앙 위치, 요람의 중앙에 있는 보석)을 바라도록 시야가 이동함.
