@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>108</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>109</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -223,9 +223,14 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="QA">📃 QA</a> <sup>5</sup></summary>
+<summary><a href="QA">📃 QA</a> <sup>6</sup></summary>
 <ul type="none">
-<li>&emsp;<a href="1차-QA-정채원">📃 [1차 QA] 정채원</a></li>
+<li><details>
+<summary><a href="1차-QA-정채원">📃 [1차 QA] 정채원</a> <sup>1</sup></summary>
+<ul type="none">
+<li>&emsp;<a href="1차-수정">1차 수정</a></li>
+</ul>
+</details></li>
 <li><details>
 <summary><a href="1차-QA-최지은">📃 [1차 QA] 최지은</a> <sup>1</sup></summary>
 <ul type="none">
