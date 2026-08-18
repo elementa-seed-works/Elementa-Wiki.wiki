@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>109</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>111</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -53,7 +53,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>69</sup></summary>
+<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>70</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1.-게임-PRD">🌱 1. 게임 PRD</a> <sup>8</sup></summary>
@@ -93,7 +93,7 @@
 </details></li>
 <li>&emsp;<a href="3.-캐릭터">🌱 3. 캐릭터</a></li>
 <li><details>
-<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>24</sup></summary>
+<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>25</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="4-1.-중앙-홀-튜토리얼">📃 4-1. 중앙 홀 (튜토리얼)</a></li>
 <li><details>
@@ -104,7 +104,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>14</sup></summary>
+<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>15</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="퍼즐-빛">✨ [퍼즐] 빛</a></li>
 <li>&emsp;<a href="상세-명세-ver-1-Legacy">✨ 상세 명세 ver 1 (Legacy)</a></li>
@@ -120,6 +120,7 @@
 <li>&emsp;<a href="에셋-묘사-ver3-Nano-banana-2-—-프롬프트">✨ ✅ 에셋 묘사 ver3 (Nano banana 2) — 프롬프트</a></li>
 <li>&emsp;<a href="컨셉-아트">✨ ✅ 컨셉 아트</a></li>
 <li>&emsp;<a href="수정-계획">🛠️ 수정 계획</a></li>
+<li>&emsp;<a href="상세-명세-ver-2-Full-Final-1">✨ ✅ 상세 명세 ver 2 - Full (Final) (1)</a></li>
 </ul>
 </details></li>
 <li><details>
@@ -223,7 +224,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="QA">📃 QA</a> <sup>6</sup></summary>
+<summary><a href="QA">📃 QA</a> <sup>7</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1차-QA-정채원">📃 [1차 QA] 정채원</a> <sup>1</sup></summary>
@@ -232,9 +233,10 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="1차-QA-최지은">📃 [1차 QA] 최지은</a> <sup>1</sup></summary>
+<summary><a href="1차-QA-최지은">📃 [1차 QA] 최지은</a> <sup>2</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="튜토리얼-시나리오">튜토리얼 시나리오</a></li>
+<li>&emsp;<a href="시네마틱-콘티">시네마틱 콘티</a></li>
 </ul>
 </details></li>
 <li>&emsp;<a href="1차-QA-엄지혜">📃 [1차 QA] 엄지혜</a></li>
@@ -244,8 +246,9 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="회의록">📝 회의록</a></b> <sup>8</sup></summary>
+<summary><b><a href="회의록">📝 회의록</a></b> <sup>9</sup></summary>
 <ul type="none">
+<li>&emsp;<a href="2026.08.18-화요일">👣 2026.08.18 화요일</a></li>
 <li>&emsp;<a href="2026.08.04-화요일">👣 2026.08.04 화요일</a></li>
 <li>&emsp;<a href="2026.07.21-화요일">👣 2026.07.21 화요일</a></li>
 <li>&emsp;<a href="2026.07.05-일요일">👣 2026.07.05 일요일</a></li>
