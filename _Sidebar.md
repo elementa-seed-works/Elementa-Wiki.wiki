@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>113</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>114</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -53,7 +53,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>71</sup></summary>
+<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>72</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1.-게임-PRD">🌱 1. 게임 PRD</a> <sup>8</sup></summary>
@@ -93,15 +93,16 @@
 </details></li>
 <li>&emsp;<a href="3.-캐릭터">🌱 3. 캐릭터</a></li>
 <li><details>
-<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>26</sup></summary>
+<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>27</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="4-1.-중앙-홀-튜토리얼">📃 4-1. 중앙 홀 (튜토리얼)</a></li>
 <li><details>
-<summary><a href="4-3.-물의-방">💧 4-3. 물의 방</a> <sup>3</sup></summary>
+<summary><a href="4-3.-물의-방">💧 4-3. 물의 방</a> <sup>4</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="상세-명세-2">💧 상세 명세</a></li>
 <li>&emsp;<a href="퍼즐-물">💧 [퍼즐] 물</a></li>
 <li>&emsp;<a href="대사">대사</a></li>
+<li>&emsp;<a href="대사-및-연출">대사 및 연출</a></li>
 </ul>
 </details></li>
 <li><details>
@@ -248,8 +249,9 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="회의록">📝 회의록</a></b> <sup>9</sup></summary>
+<summary><b><a href="회의록">📝 회의록</a></b> <sup>10</sup></summary>
 <ul type="none">
+<li>&emsp;<a href="2026.08.19-수요일">👣 2026.08.19 수요일</a></li>
 <li>&emsp;<a href="2026.08.18-화요일">👣 2026.08.18 화요일</a></li>
 <li>&emsp;<a href="2026.08.04-화요일">👣 2026.08.04 화요일</a></li>
 <li>&emsp;<a href="2026.07.21-화요일">👣 2026.07.21 화요일</a></li>
