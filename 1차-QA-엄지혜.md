@@ -1,4 +1,4 @@
-[🏠 Home](Home) › [📑 Wiki](Wiki) › [📃 QA](QA) › **📃 \[1차 QA\] 엄지혜**
+[🏠 Home](Home) › [📑 Wiki](Wiki) › [📃 QA](QA) › [📃 1차 QA](1차-QA) › **📃 \[1차 QA\] 엄지혜**
 
 # 📃 [1차 QA] 엄지혜
 
