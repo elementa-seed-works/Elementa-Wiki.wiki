@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>125</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>126</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -53,7 +53,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>72</sup></summary>
+<summary><a href="엘리멘타-PRD">🌳 엘리멘타 PRD</a> <sup>73</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="1.-게임-PRD">🌱 1. 게임 PRD</a> <sup>8</sup></summary>
@@ -93,7 +93,7 @@
 </details></li>
 <li>&emsp;<a href="3.-캐릭터">🌱 3. 캐릭터</a></li>
 <li><details>
-<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>27</sup></summary>
+<summary><a href="4.-스테이지">🌱 4. 스테이지</a> <sup>28</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="4-1.-중앙-홀-튜토리얼">📃 4-1. 중앙 홀 (튜토리얼)</a></li>
 <li><details>
@@ -106,7 +106,7 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>15</sup></summary>
+<summary><a href="4-2.-빛의-방">✨ 4-2. 빛의 방</a> <sup>16</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="퍼즐-빛">✨ [퍼즐] 빛</a></li>
 <li>&emsp;<a href="상세-명세-ver-1-Legacy">✨ 상세 명세 ver 1 (Legacy)</a></li>
@@ -123,6 +123,7 @@
 <li>&emsp;<a href="컨셉-아트">✨ ✅ 컨셉 아트</a></li>
 <li>&emsp;<a href="수정-계획">🛠️ 수정 계획</a></li>
 <li>&emsp;<a href="연출-및-대사-ver-2-수정본">✨ ✅ 연출 및 대사 - ver 2 수정본</a></li>
+<li>&emsp;<a href="효과음">효과음</a></li>
 </ul>
 </details></li>
 <li><details>
