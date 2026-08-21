@@ -1,0 +1,1448 @@
+{
+  "version": 1,
+  "renderer": 1,
+  "pages": {
+    "37335566-982b-8053-ace6-d928bdf49f47": {
+      "kind": "page",
+      "slug": "Home",
+      "title": "Main",
+      "lastEdited": "2026-07-29T10:11:00.000Z|2026-08-18T03:09:00.000Z",
+      "childOrder": [
+        "0e135566-982b-8305-adf0-8109189cd308",
+        "37535566-982b-8044-a28d-f07c928acb9b",
+        "37f35566-982b-809c-82f5-c525b01f32c5"
+      ]
+    },
+    "0e135566-982b-8305-adf0-8109189cd308": {
+      "kind": "db",
+      "slug": "공모전-일정",
+      "title": "공모전 일정",
+      "lastEdited": "2026-07-28T05:17:00.000Z",
+      "childOrder": [
+        "00235566-982b-83b0-a84a-01335094b9b4",
+        "b6535566-982b-82d8-80e6-01eb6d7622f5",
+        "f2335566-982b-8344-98b2-81811a82f8ed",
+        "00b35566-982b-8272-a623-015f72aabda4",
+        "5d535566-982b-825a-9f5b-8140c3d639a7",
+        "11835566-982b-835e-8280-818bba5995b9",
+        "5b735566-982b-8275-8a5b-812fba4bba0f",
+        "6c835566-982b-8347-a2c8-819577f14399"
+      ]
+    },
+    "00235566-982b-83b0-a84a-01335094b9b4": {
+      "kind": "page",
+      "slug": "시상식-및-후속지원",
+      "title": "시상식 및 후속지원",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "b6535566-982b-82d8-80e6-01eb6d7622f5": {
+      "kind": "page",
+      "slug": "최종-평가",
+      "title": "최종 평가",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "f2335566-982b-8344-98b2-81811a82f8ed": {
+      "kind": "page",
+      "slug": "발표-평가",
+      "title": "발표 평가",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "00b35566-982b-8272-a623-015f72aabda4": {
+      "kind": "page",
+      "slug": "멘토링",
+      "title": "멘토링",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "5d535566-982b-825a-9f5b-8140c3d639a7": {
+      "kind": "page",
+      "slug": "서류평가",
+      "title": "서류평가",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "11835566-982b-835e-8280-818bba5995b9": {
+      "kind": "page",
+      "slug": "출품작-접수-마감",
+      "title": "출품작 접수 마감",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "5b735566-982b-8275-8a5b-812fba4bba0f": {
+      "kind": "page",
+      "slug": "교육·기술지원",
+      "title": "교육·기술지원",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "6c835566-982b-8347-a2c8-819577f14399": {
+      "kind": "page",
+      "slug": "참가-신청·접수",
+      "title": "참가 신청·접수",
+      "lastEdited": "2026-07-28T04:50:00.000Z",
+      "childOrder": []
+    },
+    "37535566-982b-8044-a28d-f07c928acb9b": {
+      "kind": "db",
+      "slug": "Wiki",
+      "title": "Wiki",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": [
+        "38f35566-982b-80fa-9b0b-d940c4dbac41",
+        "38135566-982b-803d-9282-eab39aba02be",
+        "3a335566-982b-805e-bdb0-d52c9eab1f64",
+        "38735566-982b-8091-af45-d3f0b4f736ef",
+        "39735566-982b-80a4-acea-f39752b39c04",
+        "38535566-982b-8066-bfae-c9e8f1936490",
+        "39635566-982b-80c3-8792-d76034686423",
+        "38935566-982b-8060-803d-fbb3e0969493",
+        "3ac35566-982b-8095-ab72-c873ea624264",
+        "3b735566-982b-8018-bfd5-f1f151b0f60f",
+        "37535566-982b-80f8-9b51-d7ff0c67c85a"
+      ]
+    },
+    "38f35566-982b-80fa-9b0b-d940c4dbac41": {
+      "kind": "page",
+      "slug": "개발",
+      "title": "개발",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39435566-982b-8017-9f7c-d4eb413f7483",
+        "39435566-982b-8042-9429-c399d1d2f99a"
+      ]
+    },
+    "39435566-982b-8017-9f7c-d4eb413f7483": {
+      "kind": "page",
+      "slug": "버전-관리-방식",
+      "title": "버전 관리 방식",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39435566-982b-8042-9429-c399d1d2f99a": {
+      "kind": "page",
+      "slug": "네이밍-컨벤션",
+      "title": "네이밍 컨벤션",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38135566-982b-803d-9282-eab39aba02be": {
+      "kind": "page",
+      "slug": "기획",
+      "title": "기획",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "51735566-982b-823a-a0ad-01ffbdd82058",
+        "86b35566-982b-8399-a735-017452b456f7"
+      ]
+    },
+    "51735566-982b-823a-a0ad-01ffbdd82058": {
+      "kind": "page",
+      "slug": "퍼즐-물",
+      "title": "[퍼즐] 물",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "38f35566-982b-8008-b3e4-c73c5658fb76"
+      ]
+    },
+    "38f35566-982b-8008-b3e4-c73c5658fb76": {
+      "kind": "page",
+      "slug": "물-상세-명세-Draft",
+      "title": "물 상세 명세 (Draft)",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "86b35566-982b-8399-a735-017452b456f7": {
+      "kind": "page",
+      "slug": "메인-플로우",
+      "title": "메인 플로우",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "3a335566-982b-805e-bdb0-d52c9eab1f64": {
+      "kind": "page",
+      "slug": "스크럼-공유",
+      "title": "스크럼 공유",
+      "lastEdited": "2026-07-29T10:49:00.000Z",
+      "childOrder": [
+        "3ac35566-982b-8037-96ce-e6d4f7e9b8c4",
+        "3a335566-982b-80ed-8f02-c9297ab76fde"
+      ]
+    },
+    "3ac35566-982b-8037-96ce-e6d4f7e9b8c4": {
+      "kind": "page",
+      "slug": "컨셉-아트-이미지-생성-프롬프트-1",
+      "title": "컨셉 아트 이미지 생성 프롬프트 (1)",
+      "lastEdited": "2026-07-29T10:48:00.000Z",
+      "childOrder": []
+    },
+    "3a335566-982b-80ed-8f02-c9297ab76fde": {
+      "kind": "page",
+      "slug": "빛의-방-공유-영상",
+      "title": "빛의 방 공유 영상",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38735566-982b-8091-af45-d3f0b4f736ef": {
+      "kind": "page",
+      "slug": "아이디어-브레인스토밍",
+      "title": "아이디어 브레인스토밍",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "37335566-982b-8055-880e-e17cea081488",
+        "38235566-982b-80d9-b77f-c0ea53e0b3c2",
+        "38535566-982b-806e-83c3-c75e7a4ec7eb",
+        "14f35566-982b-8363-a866-8104ab1ac29c",
+        "38535566-982b-8023-b97a-fba572be0685"
+      ]
+    },
+    "37335566-982b-8055-880e-e17cea081488": {
+      "kind": "page",
+      "slug": "아이디어-기획안",
+      "title": "아이디어 기획안",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38235566-982b-80d9-b77f-c0ea53e0b3c2": {
+      "kind": "page",
+      "slug": "Story-idea",
+      "title": "Story idea",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38535566-982b-806e-83c3-c75e7a4ec7eb": {
+      "kind": "page",
+      "slug": "브레인스토밍-게임-플레이",
+      "title": "[브레인스토밍] 게임 플레이",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "14f35566-982b-8363-a866-8104ab1ac29c": {
+      "kind": "page",
+      "slug": "기획-가안",
+      "title": "기획 (가안)",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38535566-982b-8023-b97a-fba572be0685": {
+      "kind": "page",
+      "slug": "물",
+      "title": "물",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80a4-acea-f39752b39c04": {
+      "kind": "page",
+      "slug": "엘리멘타-PRD",
+      "title": "엘리멘타 PRD",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-8033-a5d5-cfe1ba2271d1",
+        "39735566-982b-805a-a728-fda96bf86769",
+        "39735566-982b-8071-bc87-f3c096ddb9e1",
+        "39735566-982b-8095-a964-f720a7fa3559",
+        "39735566-982b-8061-a15c-fae90762993f",
+        "39735566-982b-80f0-8777-ebd8253b52fd",
+        "39735566-982b-8014-bbb4-f228b31cbc34"
+      ]
+    },
+    "39735566-982b-8033-a5d5-cfe1ba2271d1": {
+      "kind": "page",
+      "slug": "1.-게임-PRD",
+      "title": "1. 게임 PRD",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-80bf-9767-d437819f1469",
+        "39735566-982b-8099-871e-e6ede091ade1",
+        "39735566-982b-8076-9861-f73c39788f0b",
+        "39735566-982b-8090-ac0c-e7e9bdd3020a",
+        "39735566-982b-8081-86ab-f6c257364c36",
+        "39735566-982b-8021-ad76-ff7cd47fae2b",
+        "39735566-982b-8024-b02e-f7e6e237de12",
+        "39735566-982b-80ce-ab3d-fca5a8759a01"
+      ]
+    },
+    "39735566-982b-80bf-9767-d437819f1469": {
+      "kind": "page",
+      "slug": "1-1.-게임-개요",
+      "title": "1-1. 게임 개요",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8099-871e-e6ede091ade1": {
+      "kind": "page",
+      "slug": "1-2.-핵심-재미",
+      "title": "1-2. 핵심 재미",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8076-9861-f73c39788f0b": {
+      "kind": "page",
+      "slug": "1-3.-게임-플레이-흐름-Core-Loop",
+      "title": "1-3. 게임 플레이 흐름 (Core Loop)",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8090-ac0c-e7e9bdd3020a": {
+      "kind": "page",
+      "slug": "1-4.-게임-진행-구조",
+      "title": "1-4. 게임 진행 구조",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8081-86ab-f6c257364c36": {
+      "kind": "page",
+      "slug": "1-5.-게임-시스템",
+      "title": "1-5. 게임 시스템",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8021-ad76-ff7cd47fae2b": {
+      "kind": "page",
+      "slug": "1-6.-조작-방식",
+      "title": "1-6. 조작 방식",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8024-b02e-f7e6e237de12": {
+      "kind": "page",
+      "slug": "1-7.-UI-개요",
+      "title": "1-7. UI 개요",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80ce-ab3d-fca5a8759a01": {
+      "kind": "page",
+      "slug": "1-8.-개발-범위",
+      "title": "1-8. 개발 범위",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-805a-a728-fda96bf86769": {
+      "kind": "page",
+      "slug": "2.-세계관-스토리",
+      "title": "2. 세계관&스토리",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-803b-853f-d668f9a3aa18",
+        "39735566-982b-80f5-b7eb-ed73a55cf758"
+      ]
+    },
+    "39735566-982b-803b-853f-d668f9a3aa18": {
+      "kind": "page",
+      "slug": "2-1.-세계관",
+      "title": "2-1. 세계관",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-80a1-9650-e8a1aebd0269",
+        "39735566-982b-800e-aa63-d4369e256e57",
+        "39735566-982b-8001-a5b7-c714b508bc03",
+        "39735566-982b-8042-beae-cc09636a24c6",
+        "39735566-982b-805e-8bb4-f9312cb8abff",
+        "39735566-982b-80b5-9340-eb8fc6e34af4",
+        "38b35566-982b-80eb-812a-ff9242809be7"
+      ]
+    },
+    "39735566-982b-80a1-9650-e8a1aebd0269": {
+      "kind": "page",
+      "slug": "1.-세상의-시작",
+      "title": "1. 세상의 시작",
+      "lastEdited": "2026-07-08T09:23:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-800e-aa63-d4369e256e57": {
+      "kind": "page",
+      "slug": "2.-인간의-시대",
+      "title": "2. 인간의 시대",
+      "lastEdited": "2026-07-08T09:23:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8001-a5b7-c714b508bc03": {
+      "kind": "page",
+      "slug": "3.-봉인되는-원소들",
+      "title": "3. 봉인되는 원소들",
+      "lastEdited": "2026-07-08T09:23:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8042-beae-cc09636a24c6": {
+      "kind": "page",
+      "slug": "4.-소멸하는-엘리멘타-종족",
+      "title": "4. 소멸하는 엘리멘타 종족",
+      "lastEdited": "2026-07-08T09:23:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-805e-8bb4-f9312cb8abff": {
+      "kind": "page",
+      "slug": "5.-대붕괴",
+      "title": "5. 대붕괴",
+      "lastEdited": "2026-07-08T09:23:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80b5-9340-eb8fc6e34af4": {
+      "kind": "page",
+      "slug": "6.-세계수의-선택",
+      "title": "6. 세계수의 선택",
+      "lastEdited": "2026-07-13T05:07:00.000Z",
+      "childOrder": []
+    },
+    "38b35566-982b-80eb-812a-ff9242809be7": {
+      "kind": "page",
+      "slug": "세계관-전체",
+      "title": "세계관 전체",
+      "lastEdited": "2026-07-08T09:23:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80f5-b7eb-ed73a55cf758": {
+      "kind": "page",
+      "slug": "2-2.-게임-진행",
+      "title": "2-2. 게임 진행",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-80e6-9ffd-dc4202a8e7ff"
+      ]
+    },
+    "39735566-982b-80e6-9ffd-dc4202a8e7ff": {
+      "kind": "page",
+      "slug": "1.-중앙-홀-튜토리얼",
+      "title": "1. 중앙 홀 (튜토리얼)",
+      "lastEdited": "2026-07-13T05:51:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8071-bc87-f3c096ddb9e1": {
+      "kind": "page",
+      "slug": "3.-캐릭터",
+      "title": "3. 캐릭터",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8095-a964-f720a7fa3559": {
+      "kind": "page",
+      "slug": "4.-스테이지",
+      "title": "4. 스테이지",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-80b1-a0d1-ed1a6bc99a1f",
+        "39735566-982b-80fa-bad2-f805abdf84f8",
+        "39735566-982b-8079-88db-efe3111f4ff2",
+        "39735566-982b-80b5-8760-cd3387f19854",
+        "39735566-982b-801b-9efb-f455d33a5297"
+      ]
+    },
+    "39735566-982b-80b1-a0d1-ed1a6bc99a1f": {
+      "kind": "page",
+      "slug": "4-1.-중앙-홀-튜토리얼",
+      "title": "4-1. 중앙 홀 (튜토리얼)",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80fa-bad2-f805abdf84f8": {
+      "kind": "page",
+      "slug": "4-3.-물의-방",
+      "title": "4-3. 물의 방",
+      "lastEdited": "2026-08-19T05:45:00.000Z",
+      "childOrder": [
+        "39535566-982b-806a-9340-fd8b1dae9168",
+        "39c35566-982b-807b-8e72-ebf2f5697aa2",
+        "3c035566-982b-8022-b48a-f445d511c2bf",
+        "3c135566-982b-80e6-9950-cb766048270d"
+      ]
+    },
+    "39535566-982b-806a-9340-fd8b1dae9168": {
+      "kind": "page",
+      "slug": "상세-명세",
+      "title": "상세 명세",
+      "lastEdited": "2026-07-22T00:00:00.000Z",
+      "childOrder": []
+    },
+    "39c35566-982b-807b-8e72-ebf2f5697aa2": {
+      "kind": "page",
+      "slug": "퍼즐-물-2",
+      "title": "[퍼즐] 물",
+      "lastEdited": "2026-08-18T07:29:00.000Z",
+      "childOrder": []
+    },
+    "3c035566-982b-8022-b48a-f445d511c2bf": {
+      "kind": "page",
+      "slug": "대사",
+      "title": "대사",
+      "lastEdited": "2026-08-18T07:30:00.000Z",
+      "childOrder": []
+    },
+    "3c135566-982b-80e6-9950-cb766048270d": {
+      "kind": "page",
+      "slug": "대사-및-연출",
+      "title": "대사 및 연출",
+      "lastEdited": "2026-08-19T05:56:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8079-88db-efe3111f4ff2": {
+      "kind": "page",
+      "slug": "4-2.-빛의-방",
+      "title": "4-2. 빛의 방",
+      "lastEdited": "2026-08-18T05:00:00.000Z",
+      "childOrder": [
+        "38635566-982b-80a7-9e26-c0112d98ebea",
+        "38e35566-982b-80cb-b868-fd887f996b6b",
+        "3ac35566-982b-8071-a8b2-eb91f12b208d",
+        "3ac35566-982b-809b-bc66-d13a73841c4c",
+        "3ac35566-982b-8031-99d2-eba0008c536a",
+        "3ac35566-982b-8016-8cc4-e61f6585e34d",
+        "3ad35566-982b-8059-ae1a-df810ba18ad1",
+        "3ad35566-982b-80b8-90df-eeb24c7b309a",
+        "3ad35566-982b-80c7-9cc0-df35bcd6d16c",
+        "3ae35566-982b-809c-ac36-e8d2a5ab3575",
+        "3ad35566-982b-8007-b741-e3cfbd06e81b",
+        "3ad35566-982b-80f0-b6f9-f55b173fc538",
+        "3ad35566-982b-8009-9fc8-c5738a33fab0",
+        "3b835566-982b-807d-8e84-ec8aaab7d15b",
+        "3c035566-982b-808f-9ccc-cbd7922089d7"
+      ]
+    },
+    "38635566-982b-80a7-9e26-c0112d98ebea": {
+      "kind": "page",
+      "slug": "퍼즐-빛",
+      "title": "[퍼즐] 빛",
+      "lastEdited": "2026-07-29T15:12:00.000Z",
+      "childOrder": []
+    },
+    "38e35566-982b-80cb-b868-fd887f996b6b": {
+      "kind": "page",
+      "slug": "상세-명세-ver-1-Legacy",
+      "title": "상세 명세 ver 1 (Legacy)",
+      "lastEdited": "2026-07-29T15:12:00.000Z",
+      "childOrder": []
+    },
+    "3ac35566-982b-8071-a8b2-eb91f12b208d": {
+      "kind": "page",
+      "slug": "참고-레이저-원리",
+      "title": "[참고] 레이저 원리",
+      "lastEdited": "2026-07-31T01:46:00.000Z",
+      "childOrder": []
+    },
+    "3ac35566-982b-809b-bc66-d13a73841c4c": {
+      "kind": "page",
+      "slug": "상세-명세-ver-2-Stage-1",
+      "title": "상세 명세 ver 2 - Stage 1",
+      "lastEdited": "2026-07-31T01:39:00.000Z",
+      "childOrder": []
+    },
+    "3ac35566-982b-8031-99d2-eba0008c536a": {
+      "kind": "page",
+      "slug": "상세-명세-ver-2-Stage-2",
+      "title": "상세 명세 ver 2 - Stage 2",
+      "lastEdited": "2026-07-31T01:39:00.000Z",
+      "childOrder": []
+    },
+    "3ac35566-982b-8016-8cc4-e61f6585e34d": {
+      "kind": "page",
+      "slug": "에셋-묘사-ver-1",
+      "title": "에셋 묘사 ver 1",
+      "lastEdited": "2026-07-30T05:41:00.000Z",
+      "childOrder": []
+    },
+    "3ad35566-982b-8059-ae1a-df810ba18ad1": {
+      "kind": "page",
+      "slug": "에셋-묘사-ver1-컨셉-아트-모음",
+      "title": "에셋 묘사 ver1 - 컨셉 아트 모음",
+      "lastEdited": "2026-07-30T05:44:00.000Z",
+      "childOrder": []
+    },
+    "3ad35566-982b-80b8-90df-eeb24c7b309a": {
+      "kind": "page",
+      "slug": "에셋-묘사-ver1-Nano-Banana-프롬프트-용",
+      "title": "에셋 묘사 ver1 - Nano Banana 프롬프트 용",
+      "lastEdited": "2026-07-30T05:42:00.000Z",
+      "childOrder": []
+    },
+    "3ad35566-982b-80c7-9cc0-df35bcd6d16c": {
+      "kind": "page",
+      "slug": "에셋-묘사-ver2",
+      "title": "에셋 묘사 ver2",
+      "lastEdited": "2026-07-30T05:46:00.000Z",
+      "childOrder": []
+    },
+    "3ae35566-982b-809c-ac36-e8d2a5ab3575": {
+      "kind": "page",
+      "slug": "상세-명세-ver-2-Full-Final",
+      "title": "✅ 상세 명세 ver 2 - Full (Final)",
+      "lastEdited": "2026-07-31T02:29:00.000Z",
+      "childOrder": []
+    },
+    "3ad35566-982b-8007-b741-e3cfbd06e81b": {
+      "kind": "page",
+      "slug": "에셋-묘사-ver3-Final",
+      "title": "✅ 에셋 묘사 ver3 (Final)",
+      "lastEdited": "2026-07-31T05:53:00.000Z",
+      "childOrder": []
+    },
+    "3ad35566-982b-80f0-b6f9-f55b173fc538": {
+      "kind": "page",
+      "slug": "에셋-묘사-ver3-Nano-banana-2-—-프롬프트",
+      "title": "✅ 에셋 묘사 ver3 (Nano banana 2) — 프롬프트",
+      "lastEdited": "2026-07-31T05:53:00.000Z",
+      "childOrder": []
+    },
+    "3ad35566-982b-8009-9fc8-c5738a33fab0": {
+      "kind": "page",
+      "slug": "컨셉-아트",
+      "title": "✅ 컨셉 아트",
+      "lastEdited": "2026-08-10T08:10:00.000Z",
+      "childOrder": []
+    },
+    "3b835566-982b-807d-8e84-ec8aaab7d15b": {
+      "kind": "page",
+      "slug": "수정-계획",
+      "title": "수정 계획",
+      "lastEdited": "2026-08-10T16:10:00.000Z",
+      "childOrder": []
+    },
+    "3c035566-982b-808f-9ccc-cbd7922089d7": {
+      "kind": "page",
+      "slug": "연출-및-대사-ver-2-수정본",
+      "title": "✅ 연출 및 대사 - ver 2 수정본",
+      "lastEdited": "2026-08-19T05:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80b5-8760-cd3387f19854": {
+      "kind": "page",
+      "slug": "4-4.-불의-방",
+      "title": "4-4. 불의 방",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "38635566-982b-804d-b6cb-c0f7e894679f",
+        "38f35566-982b-8023-9866-c05a7fec536a"
+      ]
+    },
+    "38635566-982b-804d-b6cb-c0f7e894679f": {
+      "kind": "page",
+      "slug": "퍼즐-불",
+      "title": "[퍼즐] 불",
+      "lastEdited": "2026-07-08T09:27:00.000Z",
+      "childOrder": []
+    },
+    "38f35566-982b-8023-9866-c05a7fec536a": {
+      "kind": "page",
+      "slug": "상세-명세-2",
+      "title": "상세 명세",
+      "lastEdited": "2026-07-08T09:27:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-801b-9efb-f455d33a5297": {
+      "kind": "page",
+      "slug": "4-5.-중앙-홀-최종-스테이지",
+      "title": "4-5. 중앙 홀 (최종 스테이지)",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "38735566-982b-8009-9927-c4192481d78c"
+      ]
+    },
+    "38735566-982b-8009-9927-c4192481d78c": {
+      "kind": "page",
+      "slug": "퍼즐-생물",
+      "title": "[퍼즐] 생물",
+      "lastEdited": "2026-07-08T09:27:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8061-a15c-fae90762993f": {
+      "kind": "page",
+      "slug": "5.-디자인",
+      "title": "5. 디자인",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-8097-9cc8-ff32a036b75c",
+        "39735566-982b-80c0-840a-da7514eff66f",
+        "39735566-982b-80ed-8117-c1e0b0a58aab",
+        "39735566-982b-804f-b0a3-f88f17a138a2"
+      ]
+    },
+    "39735566-982b-8097-9cc8-ff32a036b75c": {
+      "kind": "page",
+      "slug": "5-1.-맵-구성도",
+      "title": "5-1. 맵 구성도",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "38e35566-982b-8095-bbb4-c7e946ee7c6f",
+        "39735566-982b-80a5-8b31-c322917d0daa",
+        "39735566-982b-80cc-b4d4-e51e57e2e5b7",
+        "39735566-982b-802b-986e-c0ac989e3413"
+      ]
+    },
+    "38e35566-982b-8095-bbb4-c7e946ee7c6f": {
+      "kind": "page",
+      "slug": "1.-중앙홀",
+      "title": "1. 중앙홀",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80a5-8b31-c322917d0daa": {
+      "kind": "page",
+      "slug": "2.-빛의-방",
+      "title": "2. 빛의 방",
+      "lastEdited": "2026-07-29T10:52:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80cc-b4d4-e51e57e2e5b7": {
+      "kind": "page",
+      "slug": "3.-물의-방",
+      "title": "3. 물의 방",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-802b-986e-c0ac989e3413": {
+      "kind": "page",
+      "slug": "4.-불의-방",
+      "title": "4. 불의 방",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80c0-840a-da7514eff66f": {
+      "kind": "page",
+      "slug": "5-2.-UI",
+      "title": "5-2. UI",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80ed-8117-c1e0b0a58aab": {
+      "kind": "page",
+      "slug": "5-3.-에셋",
+      "title": "5-3. 에셋",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-806d-af40-c96c4f9c5fe9",
+        "39735566-982b-8019-b997-fbac08c05e55",
+        "39735566-982b-805d-b90c-cb066bd798d3"
+      ]
+    },
+    "39735566-982b-806d-af40-c96c4f9c5fe9": {
+      "kind": "page",
+      "slug": "1.-캐릭터",
+      "title": "1. 캐릭터",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8019-b997-fbac08c05e55": {
+      "kind": "page",
+      "slug": "2.-맵",
+      "title": "2. 맵",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-805d-b90c-cb066bd798d3": {
+      "kind": "page",
+      "slug": "3.-이펙트",
+      "title": "3. 이펙트",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-804f-b0a3-f88f17a138a2": {
+      "kind": "page",
+      "slug": "5-4.-시네마틱",
+      "title": "5-4. 시네마틱",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-8076-823b-fefd0357a325"
+      ]
+    },
+    "39735566-982b-8076-823b-fefd0357a325": {
+      "kind": "page",
+      "slug": "1.-스테이지-클리어-시네마틱-콘티",
+      "title": "1. 스테이지 클리어 시네마틱 콘티",
+      "lastEdited": "2026-08-18T00:56:00.000Z",
+      "childOrder": [
+        "39535566-982b-8066-b626-ebb4d089a811",
+        "39735566-982b-804a-8cf1-c72f1ab97050",
+        "39635566-982b-80e1-b29f-c9625b353080"
+      ]
+    },
+    "39535566-982b-8066-b626-ebb4d089a811": {
+      "kind": "page",
+      "slug": "스테이지-클리어-시네마틱-콘티",
+      "title": "스테이지 클리어 시네마틱 콘티",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-804a-8cf1-c72f1ab97050": {
+      "kind": "page",
+      "slug": "스테이지-클리어-시네마틱-콘티-2",
+      "title": "스테이지 클리어 시네마틱 콘티",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39635566-982b-80e1-b29f-c9625b353080": {
+      "kind": "page",
+      "slug": "스테이지-클리어-시네마틱-콘티-3",
+      "title": "스테이지 클리어 시네마틱 콘티",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80f0-8777-ebd8253b52fd": {
+      "kind": "page",
+      "slug": "6.-사운드",
+      "title": "6. 사운드",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8014-bbb4-f228b31cbc34": {
+      "kind": "page",
+      "slug": "7.-레퍼런스",
+      "title": "7. 레퍼런스",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "39735566-982b-80aa-a1ba-e2612357191d",
+        "39735566-982b-80aa-af55-c45fba81e443",
+        "39735566-982b-8017-95ac-e5dd631d3843",
+        "39735566-982b-80c8-8e04-efe6483ba428",
+        "38f35566-982b-8074-b9d3-c075bc15cf51"
+      ]
+    },
+    "39735566-982b-80aa-a1ba-e2612357191d": {
+      "kind": "page",
+      "slug": "6-1.-게임-레퍼런스",
+      "title": "6-1. 게임 레퍼런스",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80aa-af55-c45fba81e443": {
+      "kind": "page",
+      "slug": "6-2.-퍼즐-아이디어",
+      "title": "6-2. 퍼즐 아이디어",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-8017-95ac-e5dd631d3843": {
+      "kind": "page",
+      "slug": "6-3.-이미지-레퍼런스",
+      "title": "6-3. 이미지 레퍼런스",
+      "lastEdited": "2026-08-09T14:49:00.000Z",
+      "childOrder": []
+    },
+    "39735566-982b-80c8-8e04-efe6483ba428": {
+      "kind": "page",
+      "slug": "6-4.-기술-조사",
+      "title": "6-4. 기술 조사",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38f35566-982b-8074-b9d3-c075bc15cf51": {
+      "kind": "page",
+      "slug": "6-5.-학습-자료-공유",
+      "title": "6-5. 학습 자료 공유",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38535566-982b-8066-bfae-c9e8f1936490": {
+      "kind": "page",
+      "slug": "자료-조사",
+      "title": "자료 조사",
+      "lastEdited": "2026-07-29T15:04:00.000Z",
+      "childOrder": [
+        "38535566-982b-8015-ba79-e4431cf4b7cd",
+        "38e35566-982b-80d4-b239-d2121c0d9324",
+        "c7b35566-982b-8337-9e7d-810391978cc9",
+        "3a635566-982b-809b-a9ab-e3dd59d36496",
+        "3ac35566-982b-80eb-b587-e4444bfa15a5"
+      ]
+    },
+    "38535566-982b-8015-ba79-e4431cf4b7cd": {
+      "kind": "page",
+      "slug": "Assets",
+      "title": "Assets",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "38535566-982b-80ad-b4dd-d047cb7f5c99"
+      ]
+    },
+    "38535566-982b-80ad-b4dd-d047cb7f5c99": {
+      "kind": "page",
+      "slug": "환경",
+      "title": "환경",
+      "lastEdited": "2026-06-22T10:05:00.000Z",
+      "childOrder": []
+    },
+    "38e35566-982b-80d4-b239-d2121c0d9324": {
+      "kind": "page",
+      "slug": "Unity-MCP",
+      "title": "Unity MCP",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "c7b35566-982b-8337-9e7d-810391978cc9": {
+      "kind": "page",
+      "slug": "기술-스택",
+      "title": "기술 스택",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "3a635566-982b-809b-a9ab-e3dd59d36496": {
+      "kind": "page",
+      "slug": "Assets-2",
+      "title": "Assets (2)",
+      "lastEdited": "2026-07-23T12:04:00.000Z",
+      "childOrder": []
+    },
+    "3ac35566-982b-80eb-b587-e4444bfa15a5": {
+      "kind": "page",
+      "slug": "Blender-MCP",
+      "title": "Blender MCP",
+      "lastEdited": "2026-07-29T15:52:00.000Z",
+      "childOrder": []
+    },
+    "39635566-982b-80c3-8792-d76034686423": {
+      "kind": "page",
+      "slug": "제출-문서",
+      "title": "제출 문서",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "38735566-982b-803e-b31f-cffcc73432e3",
+        "39635566-982b-80df-ae9f-e10f121605e5"
+      ]
+    },
+    "38735566-982b-803e-b31f-cffcc73432e3": {
+      "kind": "page",
+      "slug": "제출-프로젝트-개발-계획서",
+      "title": "[제출] 프로젝트 개발 계획서",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": [
+        "37635566-982b-8039-a0d2-d635430a48fe",
+        "38935566-982b-8004-827c-fe868a250182",
+        "38935566-982b-803c-a939-ea133c9d7349"
+      ]
+    },
+    "37635566-982b-8039-a0d2-d635430a48fe": {
+      "kind": "page",
+      "slug": "참고-개발계획서-작성-및-제출",
+      "title": "[참고] 개발계획서 작성 및 제출",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38935566-982b-8004-827c-fe868a250182": {
+      "kind": "page",
+      "slug": "참고-개발-계획서에-들어가면-좋은-목차",
+      "title": "[참고] 개발 계획서에 들어가면 좋은 목차",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38935566-982b-803c-a939-ea133c9d7349": {
+      "kind": "page",
+      "slug": "프로젝트-계획안-작성",
+      "title": "프로젝트 계획안 작성",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "39635566-982b-80df-ae9f-e10f121605e5": {
+      "kind": "page",
+      "slug": "제출-장비-대여-신청서",
+      "title": "[제출] 장비 대여 신청서",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38935566-982b-8060-803d-fbb3e0969493": {
+      "kind": "page",
+      "slug": "팀-명-프로젝트-명-팀원-구성",
+      "title": "팀 명/프로젝트 명/팀원 구성",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "3ac35566-982b-8095-ab72-c873ea624264": {
+      "kind": "page",
+      "slug": "프롬프트-공유",
+      "title": "프롬프트 공유",
+      "lastEdited": "2026-07-29T10:52:00.000Z",
+      "childOrder": [
+        "3ac35566-982b-80c8-ae66-cb056e183890"
+      ]
+    },
+    "3ac35566-982b-80c8-ae66-cb056e183890": {
+      "kind": "page",
+      "slug": "이미지-생성-프롬프트",
+      "title": "이미지 생성 프롬프트",
+      "lastEdited": "2026-07-29T10:52:00.000Z",
+      "childOrder": []
+    },
+    "3b735566-982b-8018-bfd5-f1f151b0f60f": {
+      "kind": "page",
+      "slug": "QA",
+      "title": "QA",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": [
+        "3c335566-982b-8069-a070-e19bf055d02a",
+        "3c335566-982b-80f3-a451-ca285b346fbf"
+      ]
+    },
+    "3c335566-982b-8069-a070-e19bf055d02a": {
+      "kind": "page",
+      "slug": "1차-QA",
+      "title": "1차 QA",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": [
+        "3ba35566-982b-80ef-9b96-f9bb16d34fa0",
+        "3ba35566-982b-80e8-b768-ccd2cf6265fb",
+        "3ba35566-982b-806f-9460-c2d93e0f7d2e",
+        "3ba35566-982b-808f-ae47-e7a45135b22a"
+      ]
+    },
+    "3ba35566-982b-80ef-9b96-f9bb16d34fa0": {
+      "kind": "page",
+      "slug": "1차-QA-장하영",
+      "title": "[1차 QA] 장하영",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": []
+    },
+    "3ba35566-982b-80e8-b768-ccd2cf6265fb": {
+      "kind": "page",
+      "slug": "1차-QA-엄지혜",
+      "title": "[1차 QA] 엄지혜",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": []
+    },
+    "3ba35566-982b-806f-9460-c2d93e0f7d2e": {
+      "kind": "page",
+      "slug": "1차-QA-최지은",
+      "title": "[1차 QA] 최지은",
+      "lastEdited": "2026-08-21T02:38:00.000Z",
+      "childOrder": [
+        "3bb35566-982b-807f-87f3-da654fa5ac3a",
+        "3c335566-982b-80de-a7bd-eba03ac4800e",
+        "3c335566-982b-8011-8a02-e2de5afdd825",
+        "3c035566-982b-80f5-8e6e-cfe4fd106748"
+      ]
+    },
+    "3bb35566-982b-807f-87f3-da654fa5ac3a": {
+      "kind": "page",
+      "slug": "튜토리얼-시나리오",
+      "title": "튜토리얼 시나리오",
+      "lastEdited": "2026-08-16T16:47:00.000Z",
+      "childOrder": []
+    },
+    "3c335566-982b-80de-a7bd-eba03ac4800e": {
+      "kind": "page",
+      "slug": "중간-시나리오-클리어-후-다른-방으로-이동할때",
+      "title": "중간 시나리오 (클리어 후 다른 방으로 이동할때)",
+      "lastEdited": "2026-08-21T02:49:00.000Z",
+      "childOrder": []
+    },
+    "3c335566-982b-8011-8a02-e2de5afdd825": {
+      "kind": "page",
+      "slug": "엔딩-시나리오",
+      "title": "엔딩 시나리오",
+      "lastEdited": "2026-08-21T02:51:00.000Z",
+      "childOrder": []
+    },
+    "3c035566-982b-80f5-8e6e-cfe4fd106748": {
+      "kind": "page",
+      "slug": "시네마틱-콘티",
+      "title": "시네마틱 콘티",
+      "lastEdited": "2026-08-20T13:01:00.000Z",
+      "childOrder": []
+    },
+    "3ba35566-982b-808f-ae47-e7a45135b22a": {
+      "kind": "page",
+      "slug": "1차-QA-정채원",
+      "title": "[1차 QA] 정채원",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": [
+        "3bf35566-982b-8034-8b91-f437b40b1beb",
+        "3c035566-982b-8068-969c-eaaa4bee7e7a"
+      ]
+    },
+    "3bf35566-982b-8034-8b91-f437b40b1beb": {
+      "kind": "page",
+      "slug": "1차-수정",
+      "title": "1차 수정",
+      "lastEdited": "2026-08-17T10:04:00.000Z",
+      "childOrder": []
+    },
+    "3c035566-982b-8068-969c-eaaa4bee7e7a": {
+      "kind": "page",
+      "slug": "2차-수정",
+      "title": "2차 수정",
+      "lastEdited": "2026-08-18T22:33:00.000Z",
+      "childOrder": []
+    },
+    "3c335566-982b-80f3-a451-ca285b346fbf": {
+      "kind": "page",
+      "slug": "2차-QA",
+      "title": "2차 QA",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": [
+        "85535566-982b-820e-b2c7-01a6dc06c610",
+        "3c335566-982b-80b2-821b-c4acdf084817",
+        "01e35566-982b-829d-afed-81455845cad3",
+        "3f235566-982b-8308-8db0-0180526acf98"
+      ]
+    },
+    "85535566-982b-820e-b2c7-01a6dc06c610": {
+      "kind": "page",
+      "slug": "2차-QA-장하영",
+      "title": "[2차 QA] 장하영",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": []
+    },
+    "3c335566-982b-80b2-821b-c4acdf084817": {
+      "kind": "page",
+      "slug": "2차-QA-정채원",
+      "title": "[2차 QA] 정채원",
+      "lastEdited": "2026-08-21T00:20:00.000Z",
+      "childOrder": [
+        "3c335566-982b-80d9-a5b7-e2c6de1bb4f0"
+      ]
+    },
+    "3c335566-982b-80d9-a5b7-e2c6de1bb4f0": {
+      "kind": "page",
+      "slug": "2차-QA-1차-수정",
+      "title": "[2차 QA] 1차 수정",
+      "lastEdited": "2026-08-21T01:09:00.000Z",
+      "childOrder": []
+    },
+    "01e35566-982b-829d-afed-81455845cad3": {
+      "kind": "page",
+      "slug": "2차-QA-최지은",
+      "title": "[2차 QA] 최지은",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": []
+    },
+    "3f235566-982b-8308-8db0-0180526acf98": {
+      "kind": "page",
+      "slug": "2차-QA-엄지혜",
+      "title": "[2차 QA] 엄지혜",
+      "lastEdited": "2026-08-21T00:19:00.000Z",
+      "childOrder": []
+    },
+    "37535566-982b-80f8-9b51-d7ff0c67c85a": {
+      "kind": "page",
+      "slug": "Untitled",
+      "title": "Untitled",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "37f35566-982b-809c-82f5-c525b01f32c5": {
+      "kind": "db",
+      "slug": "회의록",
+      "title": "회의록",
+      "lastEdited": "2026-08-19T04:30:00.000Z",
+      "childOrder": [
+        "3c135566-982b-80b1-949f-cdc1f9e4c9c9",
+        "3c035566-982b-80ba-877d-e8ee5bda705a",
+        "3b235566-982b-809a-ba58-ec55855cae9a",
+        "3a435566-982b-80fa-97cb-e0b5ed5ac312",
+        "39435566-982b-8046-b621-df71f0563dd6",
+        "38c35566-982b-8097-88ee-ff2f8e6dd088",
+        "37f35566-982b-803a-8901-d1e67d6ed2fa",
+        "38235566-982b-8011-b6a7-f42db14e949d",
+        "38535566-982b-800b-a21d-fa97eabdc27d",
+        "38735566-982b-8008-abec-e7ef58891461",
+        "38735566-982b-80e5-aa84-f62b42369bed"
+      ]
+    },
+    "3c135566-982b-80b1-949f-cdc1f9e4c9c9": {
+      "kind": "page",
+      "slug": "2026.08.19-수요일",
+      "title": "2026.08.19 수요일",
+      "lastEdited": "2026-08-19T07:46:00.000Z",
+      "childOrder": []
+    },
+    "3c035566-982b-80ba-877d-e8ee5bda705a": {
+      "kind": "page",
+      "slug": "2026.08.18-화요일",
+      "title": "2026.08.18 화요일",
+      "lastEdited": "2026-08-18T04:52:00.000Z",
+      "childOrder": []
+    },
+    "3b235566-982b-809a-ba58-ec55855cae9a": {
+      "kind": "page",
+      "slug": "2026.08.04-화요일",
+      "title": "2026.08.04 화요일",
+      "lastEdited": "2026-08-19T04:39:00.000Z",
+      "childOrder": []
+    },
+    "3a435566-982b-80fa-97cb-e0b5ed5ac312": {
+      "kind": "page",
+      "slug": "2026.07.21-화요일",
+      "title": "2026.07.21 화요일",
+      "lastEdited": "2026-07-21T07:55:00.000Z",
+      "childOrder": []
+    },
+    "39435566-982b-8046-b621-df71f0563dd6": {
+      "kind": "page",
+      "slug": "2026.07.05-일요일",
+      "title": "2026.07.05 일요일",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38c35566-982b-8097-88ee-ff2f8e6dd088": {
+      "kind": "page",
+      "slug": "2026.06.27-토요일",
+      "title": "2026.06.27 토요일",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "37f35566-982b-803a-8901-d1e67d6ed2fa": {
+      "kind": "page",
+      "slug": "2026.06.14-일요일",
+      "title": "2026.06.14 일요일",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38235566-982b-8011-b6a7-f42db14e949d": {
+      "kind": "page",
+      "slug": "2026.06.17-수요일",
+      "title": "2026.06.17 수요일",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38535566-982b-800b-a21d-fa97eabdc27d": {
+      "kind": "page",
+      "slug": "2026.06.20-토요일",
+      "title": "2026.06.20 토요일",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38735566-982b-8008-abec-e7ef58891461": {
+      "kind": "page",
+      "slug": "2026.06.22-월요일",
+      "title": "2026.06.22 월요일",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    },
+    "38735566-982b-80e5-aa84-f62b42369bed": {
+      "kind": "page",
+      "slug": "Untitled-2",
+      "title": "Untitled",
+      "lastEdited": "2026-07-21T02:48:00.000Z",
+      "childOrder": []
+    }
+  },
+  "blockOwners": {
+    "632d4c85-27ea-4e19-9620-5e125e3e3984": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "ae4bfcb1-2109-45de-a332-eec4c524eb51": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "42fee222-6fbc-4742-b7f6-a61be7b7f82a": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "30cba402-712e-4704-af41-94239202e0ac": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "1b2f0cb1-6a76-4b4f-819b-37f5226b8033": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "e3c37f62-7cfd-45f6-aa00-5555b9d06112": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "d6a0afcf-a7db-4e4d-b82f-ba8aec2ccd84": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "45b71574-868a-4a14-af41-3c1ccfbcba23": "a4a67f8d-a926-4ad0-88e8-ee2ed42a301c",
+    "75b2c573-8c5b-4f98-98a8-5e539be0c5f1": "b8234671-be5b-4bc5-89f8-4edb1fd1ca7d",
+    "e74cd5d7-23d4-47d2-b6f4-49e6702dc6b4": "b8234671-be5b-4bc5-89f8-4edb1fd1ca7d",
+    "05a64d25-843a-471e-a012-bc595339ac3f": "b8234671-be5b-4bc5-89f8-4edb1fd1ca7d",
+    "f130ab9c-b458-4a57-b684-54f8b2a7fd73": "361e05c1-8310-4aef-a9f5-a33c168ba459",
+    "1ecb6e17-0435-4bec-9dfe-eca58db8d643": "7274c111-25f6-4d6a-a60a-c995f28fbce1",
+    "212f1c3e-4c90-4a53-87c8-ace37c9b6d47": "f780146c-3c71-429b-abd0-fc6bb8b96dff",
+    "2972ac9b-68c2-453d-9562-4af1876aeb09": "47cdc8ff-45fe-441b-8279-ba7d6f779a4e",
+    "a7c1157c-9dbf-425f-afb4-bc9219948aaa": "47cdc8ff-45fe-441b-8279-ba7d6f779a4e",
+    "b8ce65fa-10f8-4797-8594-18d8e3bca29a": "7ae78a89-179e-47d4-9794-6d85fc655c2c",
+    "2dfdbbe7-a3af-4b5c-8e09-cdad00b84372": "7ae78a89-179e-47d4-9794-6d85fc655c2c",
+    "0deb6087-02ad-4380-9681-1a231e8c08fe": "81e9d73d-0817-4fdc-88ff-bc95297a04e5",
+    "0b783e29-a615-407c-99b7-077e2574b4d5": "81e9d73d-0817-4fdc-88ff-bc95297a04e5",
+    "b21c0165-10f6-43ed-a147-d59e4fa0152e": "9669c230-45a7-4814-9ba4-128cd84a8d6c",
+    "ee9cf2ee-f12b-4463-b4bb-eef0e4d5a37d": "9669c230-45a7-4814-9ba4-128cd84a8d6c",
+    "669fcb53-a6ab-4a2f-ab6b-5ce8b326c56d": "81e9d73d-0817-4fdc-88ff-bc95297a04e5",
+    "a97dfff8-09f4-4369-aeec-89f16e6774bc": "693b3dd4-d9ce-4e25-adc8-5d89727fe086",
+    "46c1a711-bb39-4ad9-a28e-15d2d0eca39f": "693b3dd4-d9ce-4e25-adc8-5d89727fe086",
+    "1e192d83-c8c0-490a-bc0d-7b777044565a": "693b3dd4-d9ce-4e25-adc8-5d89727fe086",
+    "d797f747-72f7-454f-a655-d81871fa163b": "043b80ee-36f5-4924-90f4-33b6ca8ae63e",
+    "920919d3-101a-441d-af30-e1f2b652e7c9": "043b80ee-36f5-4924-90f4-33b6ca8ae63e",
+    "dbdc6c4e-c703-44df-813a-1f099f88bdcb": "043b80ee-36f5-4924-90f4-33b6ca8ae63e",
+    "a43e2a45-ebd0-41db-a86e-1dc496b314a9": "c132cbfa-1578-43cd-9a0f-d9a3acaf69c3",
+    "ae8b4b38-4ca4-40b2-a19e-5ef6217eda45": "c132cbfa-1578-43cd-9a0f-d9a3acaf69c3",
+    "0741bc05-52f4-408a-bfd9-15d5754248e4": "c132cbfa-1578-43cd-9a0f-d9a3acaf69c3",
+    "31bbbe27-62c8-4f04-8c68-112c425ff2ff": "7832b74f-c994-4ee4-bcde-f775ae51b7b2",
+    "6ea6a9ef-291b-4356-adf3-ff8c61f1200b": "7832b74f-c994-4ee4-bcde-f775ae51b7b2",
+    "a9478f44-e284-4cbe-a1c0-7e4406b64916": "693b3dd4-d9ce-4e25-adc8-5d89727fe086",
+    "055b8269-08ef-4e88-9a13-5ce8ad6b7e3e": "693b3dd4-d9ce-4e25-adc8-5d89727fe086",
+    "e4fd3212-ae3e-4c46-93e4-aabb175c1841": "7805ffbe-3f57-451d-9920-5a8d7205d7cb",
+    "358df4ad-2e37-486c-81cf-a7522b853b3e": "7805ffbe-3f57-451d-9920-5a8d7205d7cb",
+    "aa7fc80e-a6e4-446c-8dc3-2e9e542ca760": "c132cbfa-1578-43cd-9a0f-d9a3acaf69c3",
+    "c4f3e626-7521-4396-a080-f8e401ed6ef0": "c132cbfa-1578-43cd-9a0f-d9a3acaf69c3",
+    "60e0728e-bebc-4faf-bc19-b1f6cf0e28ef": "a0b5116c-5d64-4aa1-b862-581d4c11322d",
+    "1ffc60c7-c586-4ec6-b57e-ab56f19cc6d3": "a0b5116c-5d64-4aa1-b862-581d4c11322d",
+    "247085eb-3f87-45e1-84e3-883694372478": "2ca71d13-77de-4d96-bac8-cc94d4750b53",
+    "1090af10-26ef-4389-818d-b71853ae6ace": "2ca71d13-77de-4d96-bac8-cc94d4750b53",
+    "34cf6412-b3e1-484c-ab70-75c53bfe5dad": "ac396e53-24ca-4b02-aa80-eb8472bcf807",
+    "1963c10f-5200-43b6-9cc2-4f34f5eacd42": "ac396e53-24ca-4b02-aa80-eb8472bcf807",
+    "bac9c6b6-6048-4ed0-881a-f3e6e9ab4b86": "2ca71d13-77de-4d96-bac8-cc94d4750b53",
+    "d6811661-2332-494b-a5a0-f2c1c274c760": "dda96908-5028-4dca-8c5c-2612caccceae",
+    "a6844584-398f-40f4-a145-5f6fba9d8f06": "156a2950-4591-429e-8085-408bd8d06bd3",
+    "c12d6ad9-c855-467c-9a6b-32fdf8330f7a": "156a2950-4591-429e-8085-408bd8d06bd3",
+    "966ba9aa-59b3-4220-961d-55b39fc9caee": "628eb2ea-0caf-447d-8727-e3e6f779afd0",
+    "f7d144a1-7fde-4dc2-90a3-650dea90e945": "628eb2ea-0caf-447d-8727-e3e6f779afd0",
+    "8301a7dc-4022-4e26-9ef8-615ed37e053c": "1a6e55ed-a264-49a5-9581-fafb5e0b963b",
+    "01ccb9e3-5bc7-4c0b-aeea-09c94bec8640": "1a6e55ed-a264-49a5-9581-fafb5e0b963b",
+    "d37825fd-16d4-4690-9ffb-6035bc6d2281": "b2f74d30-b9b8-4231-ac28-068fa2593a97",
+    "62d32a84-012a-4b4a-bd55-107eb1cd902a": "b2f74d30-b9b8-4231-ac28-068fa2593a97",
+    "28d5b301-529d-40f3-9a5f-898cafb544f8": "b2f74d30-b9b8-4231-ac28-068fa2593a97",
+    "e52e58f2-7d15-4d8b-9e63-67ef8acc0793": "b2f74d30-b9b8-4231-ac28-068fa2593a97",
+    "afca8ea3-8aef-448c-a127-5755da5cf403": "23efe651-2a41-4c48-982e-f3803cf99b24",
+    "4c7a9e91-e09f-464d-8210-e3e95d8908e7": "23efe651-2a41-4c48-982e-f3803cf99b24",
+    "00742d3c-d246-49a8-bea0-77ebb8a4ddde": "7832b74f-c994-4ee4-bcde-f775ae51b7b2",
+    "59902af9-597d-4099-8c7d-b179d533d4a6": "431f7d0a-4212-4dd7-aa8a-8e9bc4942c38",
+    "417c66dc-228f-4a81-86c7-08e72910ca09": "00642b58-37ea-4c46-bc5b-4dc586a386cc",
+    "41a713d6-14b3-4990-a257-b9c821792f05": "00642b58-37ea-4c46-bc5b-4dc586a386cc",
+    "5f48c66a-f9c5-4c5b-aedb-db9fa8e12e08": "01abede1-2099-43b4-8f98-83c6eb6b3c10",
+    "2b35b5f9-8411-4f54-a22e-5c5db5b661d2": "01abede1-2099-43b4-8f98-83c6eb6b3c10",
+    "07d070fb-2b59-4a6c-87a8-3b17eca9af51": "ed0ae17a-f63c-4140-8e29-296232184feb",
+    "74ace9c9-c84e-484d-bd62-48d25529ef86": "8b6a80ca-5af8-4499-9c33-91b2071eadc2",
+    "7932d78b-36d7-4979-b8a2-e38ef1d6f423": "8b6a80ca-5af8-4499-9c33-91b2071eadc2",
+    "87bfd9f6-ce92-48ea-be2e-b4fd6888bdd9": "25b7547a-c775-4552-a560-1f32984c6eb4",
+    "cbc8ccc0-e867-41d3-91cb-2a3c95225cf2": "7805ffbe-3f57-451d-9920-5a8d7205d7cb",
+    "67b3390e-7cb2-4c91-b571-c077dca293bb": "054b6590-8deb-4ba6-98e0-1d936d186191",
+    "c82e507d-84fc-4282-b6f7-c31408fc2c9a": "054b6590-8deb-4ba6-98e0-1d936d186191",
+    "0e05b448-5769-4c1f-9309-0df58024ac4f": "054b6590-8deb-4ba6-98e0-1d936d186191",
+    "3f1d5bbd-9d19-4b65-b5cb-65f04dbfacf4": "8e394c35-6df9-4f8c-afbd-f61a294955e1",
+    "18542a76-2b9f-474f-a831-49c72ced7bcb": "8e394c35-6df9-4f8c-afbd-f61a294955e1",
+    "1095eb73-8962-4a88-bcd2-bceec2e9f125": "8e394c35-6df9-4f8c-afbd-f61a294955e1",
+    "59666b72-e50c-47f7-ad96-d02018789224": "d6b1a1bb-121b-4c66-a856-05f9b30391cc",
+    "53e24287-6328-4a95-a039-fbebbff38b4d": "d6b1a1bb-121b-4c66-a856-05f9b30391cc",
+    "f30818e2-5726-46c5-94af-a60716b4bf72": "d6b1a1bb-121b-4c66-a856-05f9b30391cc",
+    "de09e659-c7f1-4f9a-8561-8e252ba19923": "227f9167-2713-44c7-a62d-d30963fbb7fa",
+    "55eacf5a-90b9-48f9-bc37-7f922579c64d": "227f9167-2713-44c7-a62d-d30963fbb7fa",
+    "27aa157c-af50-4612-ab4c-7eaf3bca297b": "88d762d0-f252-406d-986d-07664109ee84",
+    "fcfabf99-635d-492d-a705-4280b97213c9": "88d762d0-f252-406d-986d-07664109ee84",
+    "408b086d-d168-4d1b-a742-d99b3e658bbf": "88d762d0-f252-406d-986d-07664109ee84",
+    "1f071dcc-9360-47f2-bf7b-fdf5d93df8d2": "a7457d21-7c00-42f9-a2a5-fa79a1239001",
+    "fdb9924c-7754-4ab4-96cc-2a54eed5036a": "9f532f44-ec1a-4503-bc17-fcf913857591",
+    "fb154bc7-8612-4b61-a528-9877c4c2f327": "7805ffbe-3f57-451d-9920-5a8d7205d7cb",
+    "755e85bd-271c-4307-8e73-abd2e067de47": "aed321f6-3dd2-40e6-8686-3a3839c0963c",
+    "c685a814-155d-49be-bb7e-cd46f9cbb769": "aed321f6-3dd2-40e6-8686-3a3839c0963c",
+    "ed6ca155-b57f-4c8d-a6db-6a0b2638f439": "054b6590-8deb-4ba6-98e0-1d936d186191",
+    "c07cffcc-a61e-4b73-8237-796ac7486948": "7ebc5a25-d804-4e8b-a264-276073892388",
+    "cd38a562-d038-4577-9a9e-0c0eabb8fd09": "1edd8bfe-b00f-4f04-a372-0abe99dc66f8",
+    "51a518b3-aa51-4866-85dc-75e764649c7a": "1edd8bfe-b00f-4f04-a372-0abe99dc66f8",
+    "925075b6-3cf8-4135-b8ca-cf9098bc67e4": "1edd8bfe-b00f-4f04-a372-0abe99dc66f8",
+    "ec74a8aa-984d-42ab-93f1-27ab7b3020f5": "ffc06f1a-a3a7-4968-b4e6-560781230d4e",
+    "36e4d4df-7bfa-4976-bf5f-0994a2026039": "ffc06f1a-a3a7-4968-b4e6-560781230d4e",
+    "94dc8fee-08d8-480d-a283-bf49d2e60f59": "bf200a87-57ab-4f07-8636-e90789ab74c5",
+    "a3ab3264-6c9c-4b1e-af09-1a2cead85dcb": "bf200a87-57ab-4f07-8636-e90789ab74c5",
+    "589a90ac-14ec-4ec9-871d-24134e060065": "bf200a87-57ab-4f07-8636-e90789ab74c5",
+    "8c56b402-311d-4739-ac00-03ff8cf4948e": "ffc06f1a-a3a7-4968-b4e6-560781230d4e",
+    "205e25d9-1d16-4e6c-9a43-34fbbcea4795": "ffc06f1a-a3a7-4968-b4e6-560781230d4e",
+    "7dadd165-1c60-440c-83ab-96579d2606e7": "ffc06f1a-a3a7-4968-b4e6-560781230d4e",
+    "be54d530-a8a1-41bd-95cc-8bc4bfb3cfab": "ffc06f1a-a3a7-4968-b4e6-560781230d4e",
+    "2386378f-cda7-419c-b60f-4db18066e391": "88d762d0-f252-406d-986d-07664109ee84",
+    "7113527e-baf0-4256-88f0-aebbfab09fcc": "88d762d0-f252-406d-986d-07664109ee84",
+    "d816d5f1-56c6-431f-abe7-171fc7a7dc7b": "29140cc8-62f8-4c82-b549-18c5287a9a45",
+    "0b8255b8-823f-4b8f-85f5-e345e40c2b8e": "29140cc8-62f8-4c82-b549-18c5287a9a45",
+    "c67afd2d-5fb8-4c75-99b6-d34957057c51": "29140cc8-62f8-4c82-b549-18c5287a9a45",
+    "4a93bc16-84d4-4efc-8c12-bffa070d7ee9": "14851f4f-02ce-4f17-a735-b77b002765e4",
+    "b4e56984-ec7c-47c6-ba46-4711fbfec695": "14851f4f-02ce-4f17-a735-b77b002765e4",
+    "88df54b5-1062-4839-abf6-f4ff241cef38": "14851f4f-02ce-4f17-a735-b77b002765e4",
+    "ffb54932-8cc8-4a65-8de7-e1bb2b41ced7": "c865be55-ef1f-4190-bdca-414cff4b9234",
+    "a28295e3-c894-4d5c-8a86-8e464daa1d4e": "c865be55-ef1f-4190-bdca-414cff4b9234",
+    "05bcdb1b-1ac0-44ae-a878-741a8175e9cb": "6fda5958-1bc9-416c-b617-a04ec2d32695",
+    "08545fa7-924e-4037-9791-b954c456e55c": "1f9c5d30-ac26-4c04-aef6-b7cfb9175000",
+    "90a26962-a9d9-4aed-bb00-3e3499cac906": "1f9c5d30-ac26-4c04-aef6-b7cfb9175000",
+    "3fc69f9b-994a-494d-bff1-ebf235c569cc": "a5982bd9-3d74-40d3-a772-7c41145023da",
+    "3342e780-f7f7-4fd5-9b36-edf576147e08": "a5982bd9-3d74-40d3-a772-7c41145023da",
+    "f6e0a9bf-644f-4bb7-a526-44a29e2bfc01": "a40b5889-ce86-4cd7-b7a2-aa88925094d3",
+    "f5049d2b-771f-4013-823d-d039874108d2": "a40b5889-ce86-4cd7-b7a2-aa88925094d3",
+    "d553ce7d-7256-4639-9237-772841a7f788": "a5982bd9-3d74-40d3-a772-7c41145023da",
+    "55d9cff6-bf1e-4f3f-bff0-48a14dd0036c": "a40b5889-ce86-4cd7-b7a2-aa88925094d3",
+    "2d48058a-13eb-4afe-877c-ecbec766569d": "1f9c5d30-ac26-4c04-aef6-b7cfb9175000",
+    "ef31b17a-adfb-4fc9-b3d2-f9a416933cd7": "81902dde-be74-4515-92b3-c3104f5378b9",
+    "27a98906-bcf5-423d-9809-74ec2e4a157e": "8d920f24-f805-467e-8de4-7853c27c55b0",
+    "fe4ffc9e-bdd7-4569-801b-b0e0304a3d6b": "8d920f24-f805-467e-8de4-7853c27c55b0",
+    "266e26f3-ae39-44f2-af4a-50bd3572aff3": "8d920f24-f805-467e-8de4-7853c27c55b0",
+    "a5891f20-be26-4b4e-84cf-f5147f1a4dba": "2828838f-1d6c-4383-bcef-1d36f0f355ad",
+    "ce026188-e284-4f48-aba5-94a42d12128f": "b61857a2-36b2-4aae-8f69-461bb400a022",
+    "10835566-982b-80de-b85b-d0060b73fbfc": "10835566-982b-807c-ad06-fbbb0028c963",
+    "10835566-982b-8092-b139-cbe53b2424e1": "10835566-982b-807c-ad06-fbbb0028c963",
+    "36e6c17d-768f-4a7a-8e2d-3b95df94a223": "10835566-982b-807c-ad06-fbbb0028c963",
+    "defe90f5-5504-4824-8f65-e6f84aad2783": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "c2d2f25c-d958-4ca1-bc09-df0d8e9a9c70": "cd1bd0aa-7415-49c6-a86d-b8d9093c1818",
+    "13035566-982b-8027-95d9-ca8309ba49e4": "cd1bd0aa-7415-49c6-a86d-b8d9093c1818",
+    "13035566-982b-807f-88c1-f30240558124": "cd1bd0aa-7415-49c6-a86d-b8d9093c1818",
+    "6e78d731-534a-45c0-8f04-01e0021cd333": "cd1bd0aa-7415-49c6-a86d-b8d9093c1818",
+    "84b67c58-90db-49ae-8a75-598a711f1b91": "cd1bd0aa-7415-49c6-a86d-b8d9093c1818",
+    "10035566-982b-802b-ad5a-f8b0b8b38b8b": "cd1bd0aa-7415-49c6-a86d-b8d9093c1818",
+    "13035566-982b-80ca-80cf-eccb5b9f6f4e": "cd1bd0aa-7415-49c6-a86d-b8d9093c1818",
+    "11835566-982b-80fe-8d4e-c2bc072c0701": "dd541e5c-4526-41f9-97c7-03eac0f458d6",
+    "e2f53102-f9d3-4ac5-98a9-6492be479fc0": "dd541e5c-4526-41f9-97c7-03eac0f458d6",
+    "2540bb7d-fec2-40a0-9b0a-ae2bc361e148": "dd541e5c-4526-41f9-97c7-03eac0f458d6",
+    "16f35566-982b-80b1-8d25-d62634bc5e32": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "18e35566-982b-8013-ad65-e77d5bcca691": "7e7cce92-7eb4-4c95-8a7c-6b9111daf04d",
+    "1c535566-982b-80be-8d27-f327ee2d748d": "7e7cce92-7eb4-4c95-8a7c-6b9111daf04d",
+    "1c535566-982b-800c-9b15-e4ff523c2276": "7e7cce92-7eb4-4c95-8a7c-6b9111daf04d",
+    "1f67dfde-b61d-4b77-9592-457d42373874": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "a957fcd0-b182-4972-930d-ce4505b932db": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "1c535566-982b-803e-bee4-c8fc9e34974d": "1c535566-982b-8006-81fa-e08224247ee7",
+    "1c535566-982b-8043-abb2-e09427ea8e68": "1c535566-982b-8006-81fa-e08224247ee7",
+    "1c535566-982b-8057-94da-ea9f5c256c0a": "1c535566-982b-8006-81fa-e08224247ee7",
+    "1c535566-982b-800b-a82b-c00f6dd7d736": "1c535566-982b-8049-9548-f4f50073a17b",
+    "1c535566-982b-8035-b04d-f9ba0c9f6c1c": "1c535566-982b-8049-9548-f4f50073a17b",
+    "1c535566-982b-80ad-8c68-d5f13f942088": "1c535566-982b-8049-9548-f4f50073a17b",
+    "1a235566-982b-80de-84c1-ffec19d1647b": "9656de7a-bd1a-4dcc-9bd0-5c1236e5edaa",
+    "1a235566-982b-8047-8bce-deaf08b4cd77": "9656de7a-bd1a-4dcc-9bd0-5c1236e5edaa",
+    "1a235566-982b-807e-85f0-c44f87b36042": "9656de7a-bd1a-4dcc-9bd0-5c1236e5edaa",
+    "1e235566-982b-809e-ab2b-fa39dd8753b3": "19b35566-982b-80f8-9a99-d5124b7f4584",
+    "1e235566-982b-8046-8785-f2d336c090f0": "19b35566-982b-80f8-9a99-d5124b7f4584",
+    "1e235566-982b-8047-b632-dcf4a20cc00a": "19b35566-982b-80f8-9a99-d5124b7f4584",
+    "20335566-982b-8050-ae40-cf20ee851326": "20335566-982b-8032-9410-c1a71e4cc46f",
+    "20335566-982b-808d-9aac-df942ca568e5": "20335566-982b-8032-9410-c1a71e4cc46f",
+    "3c2cf97a-7e67-425e-9d4d-e684d962940e": "dd541e5c-4526-41f9-97c7-03eac0f458d6",
+    "21335566-982b-81b5-afd3-eb868f712ea1": "21335566-982b-8012-8d07-d3b3028ea2b9",
+    "21335566-982b-81aa-af83-ee2da949a685": "21335566-982b-8012-8d07-d3b3028ea2b9",
+    "21335566-982b-81e4-8707-d4d7711322f8": "21335566-982b-8012-8d07-d3b3028ea2b9",
+    "22c35566-982b-800f-b612-d9c7aa569f44": "21635566-982b-80e5-8ef5-c2eea5b5d93f",
+    "820925bb-e172-4293-bfcf-d11b412f41d0": "ffc06f1a-a3a7-4968-b4e6-560781230d4e",
+    "18e35566-982b-8059-8fa1-de942853c916": "18e35566-982b-80d7-b12b-e2606452ef79",
+    "18e35566-982b-8068-967b-c08fb9ac2ab6": "18e35566-982b-80d7-b12b-e2606452ef79",
+    "24b35566-982b-8066-a536-fd2c9ded2086": "29140cc8-62f8-4c82-b549-18c5287a9a45",
+    "24b35566-982b-800c-ad51-dbd01fe68ba3": "29140cc8-62f8-4c82-b549-18c5287a9a45",
+    "24b35566-982b-8000-a267-d48e14d42ae6": "29140cc8-62f8-4c82-b549-18c5287a9a45",
+    "25b35566-982b-80e5-a48b-facfafc323c6": "25b35566-982b-8003-a67d-d3bccb11822b",
+    "425ff3af-1586-4384-80ce-01e67412751d": "bec43a23-a27e-4ab5-9d3a-dae6b53e8068",
+    "d0eb5445-ec83-4f3d-89cd-5a7699d4218c": "bec43a23-a27e-4ab5-9d3a-dae6b53e8068",
+    "28b35566-982b-809b-9e96-f7df850524f9": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "20c35566-982b-80f9-b638-d7b4aa84c0ba": "20c35566-982b-8033-acb1-e029674a3d20",
+    "1a235566-982b-8008-9b96-e39b851203b9": "bec43a23-a27e-4ab5-9d3a-dae6b53e8068",
+    "28b35566-982b-8070-aa78-eced844eaa70": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "2b935566-982b-80d5-b741-e8c392008a54": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "2c435566-982b-8055-aef6-e3a87987d2cd": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "2e935566-982b-8092-9d6a-e39bd5ef4c58": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "2e935566-982b-80cb-a614-dfee47254b70": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "37f7166a-212f-4d28-b504-f6667ad47e73": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "1c535566-982b-80bf-bd6a-cf5b0f112c78": "7e7cce92-7eb4-4c95-8a7c-6b9111daf04d",
+    "20335566-982b-807d-ab04-d989bcb7be72": "20335566-982b-8032-9410-c1a71e4cc46f",
+    "2c435566-982b-807b-b42d-cef6ca3fcff4": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "2e635566-982b-802e-8bb3-e6ae329949e0": "2c535566-982b-8043-8c92-e71360c7fcd3",
+    "2e635566-982b-8090-9729-f4fb122a47c7": "2c535566-982b-8043-8c92-e71360c7fcd3",
+    "2e935566-982b-8028-a682-e28b3c25888a": "0a492cd4-ceb6-4669-afc7-d121e80ab676",
+    "30c35566-982b-8111-a269-daae83caf456": "30c35566-982b-8023-9724-eedb8e6a62b8",
+    "30c35566-982b-8129-ac9c-fb7b28853d10": "30c35566-982b-8023-9724-eedb8e6a62b8",
+    "30c35566-982b-81a2-a316-dacdca59595b": "30c35566-982b-8023-9724-eedb8e6a62b8",
+    "30c35566-982b-8159-9529-d5149b6ba966": "30c35566-982b-8023-9724-eedb8e6a62b8",
+    "30c35566-982b-8186-8e8e-df8e16bdc499": "30c35566-982b-8023-9724-eedb8e6a62b8",
+    "30c35566-982b-813a-b04d-f20c477bd30b": "30c35566-982b-8023-9724-eedb8e6a62b8",
+    "30c35566-982b-81ab-8a6e-f4889f0c315b": "30c35566-982b-8023-9724-eedb8e6a62b8",
+    "30f35566-982b-80a1-aaaf-c794237ff58b": "2ac35566-982b-80a3-9211-d51cdd9879fa",
+    "2e035566-982b-80a9-acae-fd4bb55bdee2": "20335566-982b-8032-9410-c1a71e4cc46f",
+    "25c35566-982b-8037-a377-ebd1dba841b3": "20335566-982b-8032-9410-c1a71e4cc46f",
+    "32b35566-982b-811b-931e-e3867f9da62d": "32b35566-982b-803b-8f9a-e8fa70745a45",
+    "32b35566-982b-81ab-b2d3-c86a8519ae3a": "32b35566-982b-803b-8f9a-e8fa70745a45",
+    "8983782c-450e-4c60-add7-e1224634a1a0": "88d762d0-f252-406d-986d-07664109ee84",
+    "32d35566-982b-81fb-895a-e07a76d843ce": "32d35566-982b-80d7-975a-cccc91ef1f1f",
+    "32d35566-982b-81e2-8b1d-ee15bc9c2fa4": "32d35566-982b-80d7-975a-cccc91ef1f1f",
+    "32d35566-982b-8188-aafc-d59c02088a2b": "32d35566-982b-80d7-975a-cccc91ef1f1f",
+    "32d35566-982b-8135-a9ff-f62f690043cc": "32d35566-982b-80d7-975a-cccc91ef1f1f",
+    "32d35566-982b-8169-88fc-f69293b34c56": "32d35566-982b-80d7-975a-cccc91ef1f1f",
+    "32d35566-982b-81a1-820d-e9808542d9eb": "32d35566-982b-80d7-975a-cccc91ef1f1f",
+    "32d35566-982b-812f-948c-c9250f7fff70": "32d35566-982b-80d7-975a-cccc91ef1f1f",
+    "18e35566-982b-8086-a0a0-c8623ebac535": "18e35566-982b-80d7-b12b-e2606452ef79",
+    "26335566-982b-802f-826b-f356a03b6217": "23e35566-982b-80b5-83bc-cf82f53d8c7b",
+    "26335566-982b-8045-9f58-f10a39d3a4fd": "23e35566-982b-80b5-83bc-cf82f53d8c7b",
+    "3a135566-982b-807b-a2e0-c5d27aeb1235": "30a35566-982b-8060-a0ea-ddb7dcde4610",
+    "3a135566-982b-801d-9278-e1367054512e": "30a35566-982b-8060-a0ea-ddb7dcde4610",
+    "25435566-982b-809b-b607-c30edeaf1fea": "23b35566-982b-80eb-ab11-c3ae237af10f",
+    "25435566-982b-8049-9f66-f1aca2c67a85": "23b35566-982b-80eb-ab11-c3ae237af10f",
+    "1c235566-982b-8061-a210-df5e1bcaa597": "1c235566-982b-805b-bf06-fb88da83a526",
+    "1c235566-982b-8023-ad3d-dc5aeb29b856": "1c235566-982b-805b-bf06-fb88da83a526",
+    "cf0bdf12-3757-4ae4-b883-061f1120ce86": "8d920f24-f805-467e-8de4-7853c27c55b0",
+    "915930b5-0ed1-4a79-9c95-e07a382eede9": "8d920f24-f805-467e-8de4-7853c27c55b0",
+    "3ab35566-982b-8056-9a6e-c3e44e5a912e": "3ab35566-982b-80a0-9a8c-e9d306179d2f",
+    "30735566-982b-8004-9ef8-f616df10c25c": "2f435566-982b-806c-88a9-c93e5a809eb3",
+    "30735566-982b-80da-b4aa-c067701f5581": "2f435566-982b-806c-88a9-c93e5a809eb3",
+    "26335566-982b-8095-9c6b-d0a789bf5187": "23e35566-982b-80b5-83bc-cf82f53d8c7b",
+    "3a135566-982b-80ec-bbcb-ccd8d97d6ce8": "30a35566-982b-8060-a0ea-ddb7dcde4610"
+  }
+}

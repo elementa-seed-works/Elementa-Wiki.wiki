@@ -2,6 +2,7 @@
 
 # 📃 Story idea
 
+<!-- notion-sync:body -->
 ![image.png](assets/fb49908724e5cc80.png)
 
 ## 스토리 요약
@@ -449,3 +450,4 @@ AETHER
 > 원소를 이해하고, 연결하고, 다시 숨 쉬게 하라. 🌳✨🧪
 
 </details>
+<!-- /notion-sync:body -->

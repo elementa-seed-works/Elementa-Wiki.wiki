@@ -2,6 +2,7 @@
 
 # 에셋 묘사 ver1 - Nano Banana 프롬프트 용
 
+<!-- notion-sync:body -->
 # 빛의 방 — 컨셉아트 발주서 (Nano Banana 판)
 
 > 🍌 원본 발주서는 SDXL 기준으로 쓰여 있다. 이 페이지는 같은 내용을 Nano Banana(Gemini 3 Pro Image)에 맞춰 다시 쓴 것이다. 항목 번호와 치수는 원본과 동일하므로 서로 대조해 볼 수 있다.
@@ -1103,3 +1104,4 @@ This is the brightest, fullest moment, the opposite of the temple's usual dim lo
 | 5차 | A-15 · C-1 – C-3      | 연출 키아트. 앞의 에셋이 다 나온 뒤라야 장면이 성립한다                                  |
 
 > ⚙️ 개수가 어긋난 결과(거울 스무 개, 광석 스물다섯 개, 돔 패널 마흔여덟 장)는 다시 뽑는 대신 그 이미지를 참조로 넣고 "거울 개수를 스무 개로 맞추고 나머지는 그대로 유지한다"처럼 편집 프롬프트를 던지는 편이 빠르다. 참조 편집은 nano banana가 가장 잘하는 일이다.
+<!-- /notion-sync:body -->

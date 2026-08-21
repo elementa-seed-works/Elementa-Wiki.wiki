@@ -14,7 +14,7 @@
 </ul>
 </details>
 <details open>
-<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>121</sup></summary>
+<summary><b><a href="Wiki">📑 Wiki</a></b> <sup>124</sup></summary>
 <ul type="none">
 <li><details>
 <summary><a href="개발">💻 개발</a> <sup>2</sup></summary>
@@ -27,7 +27,7 @@
 <summary><a href="기획">🗺️ 기획</a> <sup>3</sup></summary>
 <ul type="none">
 <li><details>
-<summary><a href="퍼즐-물-2">💧 [퍼즐] 물</a> <sup>1</sup></summary>
+<summary><a href="퍼즐-물">💧 [퍼즐] 물</a> <sup>1</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="물-상세-명세-Draft">📃 물 상세 명세 (Draft)</a></li>
 </ul>
@@ -99,8 +99,8 @@
 <li><details>
 <summary><a href="4-3.-물의-방">💧 4-3. 물의 방</a> <sup>4</sup></summary>
 <ul type="none">
-<li>&emsp;<a href="상세-명세-2">💧 상세 명세</a></li>
-<li>&emsp;<a href="퍼즐-물">💧 [퍼즐] 물</a></li>
+<li>&emsp;<a href="상세-명세">💧 상세 명세</a></li>
+<li>&emsp;<a href="퍼즐-물-2">💧 [퍼즐] 물</a></li>
 <li>&emsp;<a href="대사">대사</a></li>
 <li>&emsp;<a href="대사-및-연출">대사 및 연출</a></li>
 </ul>
@@ -129,7 +129,7 @@
 <summary><a href="4-4.-불의-방">🔥 4-4. 불의 방</a> <sup>2</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="퍼즐-불">🔥 [퍼즐] 불</a></li>
-<li>&emsp;<a href="상세-명세">🔥 상세 명세</a></li>
+<li>&emsp;<a href="상세-명세-2">🔥 상세 명세</a></li>
 </ul>
 </details></li>
 <li><details>
@@ -167,9 +167,9 @@
 <li><details>
 <summary><a href="1.-스테이지-클리어-시네마틱-콘티">📃 1. 스테이지 클리어 시네마틱 콘티</a> <sup>3</sup></summary>
 <ul type="none">
-<li>&emsp;<a href="스테이지-클리어-시네마틱-콘티-3">✨ 스테이지 클리어 시네마틱 콘티</a></li>
-<li>&emsp;<a href="스테이지-클리어-시네마틱-콘티">🔥 스테이지 클리어 시네마틱 콘티</a></li>
-<li>&emsp;<a href="스테이지-클리어-시네마틱-콘티-2">💧 스테이지 클리어 시네마틱 콘티</a></li>
+<li>&emsp;<a href="스테이지-클리어-시네마틱-콘티">✨ 스테이지 클리어 시네마틱 콘티</a></li>
+<li>&emsp;<a href="스테이지-클리어-시네마틱-콘티-2">🔥 스테이지 클리어 시네마틱 콘티</a></li>
+<li>&emsp;<a href="스테이지-클리어-시네마틱-콘티-3">💧 스테이지 클리어 시네마틱 콘티</a></li>
 </ul>
 </details></li>
 </ul>
@@ -226,17 +226,19 @@
 </ul>
 </details></li>
 <li><details>
-<summary><a href="QA">📃 QA</a> <sup>15</sup></summary>
+<summary><a href="QA">📃 QA</a> <sup>17</sup></summary>
 <ul type="none">
 <li><details>
-<summary><a href="1차-QA">📃 1차 QA</a> <sup>8</sup></summary>
+<summary><a href="1차-QA">📃 1차 QA</a> <sup>10</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="1차-QA-장하영">📃 [1차 QA] 장하영</a></li>
 <li>&emsp;<a href="1차-QA-엄지혜">📃 [1차 QA] 엄지혜</a></li>
 <li><details>
-<summary><a href="1차-QA-최지은">📃 [1차 QA] 최지은</a> <sup>2</sup></summary>
+<summary><a href="1차-QA-최지은">📃 [1차 QA] 최지은</a> <sup>4</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="튜토리얼-시나리오">튜토리얼 시나리오</a></li>
+<li>&emsp;<a href="중간-시나리오-클리어-후-다른-방으로-이동할때">중간 시나리오 (클리어 후 다른 방으로 이동할때)</a></li>
+<li>&emsp;<a href="엔딩-시나리오">엔딩 시나리오</a></li>
 <li>&emsp;<a href="시네마틱-콘티">시네마틱 콘티</a></li>
 </ul>
 </details></li>
@@ -265,10 +267,11 @@
 </details></li>
 </ul>
 </details></li>
+<li>&emsp;<a href="Untitled">📃 Untitled</a></li>
 </ul>
 </details>
 <details open>
-<summary><b><a href="회의록">📝 회의록</a></b> <sup>10</sup></summary>
+<summary><b><a href="회의록">📝 회의록</a></b> <sup>11</sup></summary>
 <ul type="none">
 <li>&emsp;<a href="2026.08.19-수요일">👣 2026.08.19 수요일</a></li>
 <li>&emsp;<a href="2026.08.18-화요일">👣 2026.08.18 화요일</a></li>
@@ -280,5 +283,6 @@
 <li>&emsp;<a href="2026.06.17-수요일">👣 2026.06.17 수요일</a></li>
 <li>&emsp;<a href="2026.06.20-토요일">👣 2026.06.20 토요일</a></li>
 <li>&emsp;<a href="2026.06.22-월요일">👣 2026.06.22 월요일</a></li>
+<li>&emsp;<a href="Untitled-2">👣 Untitled</a></li>
 </ul>
 </details>

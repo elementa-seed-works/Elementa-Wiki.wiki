@@ -2,6 +2,7 @@
 
 # 📃 Unity MCP
 
+<!-- notion-sync:body -->
 ![%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2026-07-13_235942.png](assets/a7f18db39786dae5.png)
 
 `unity hub` > `windows` > `package Management` > `package manager`
@@ -51,3 +52,4 @@ IDE에서 UnityMCP를 다음과 같이 추가.
 ![%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2026-07-14_001532.png](assets/5ab99a7ad265f47a.png)
 
 IDE 에서 다시 확인해보면 MCP가 정상적으로 동작하는 것을 확인할 수 있다.
+<!-- /notion-sync:body -->

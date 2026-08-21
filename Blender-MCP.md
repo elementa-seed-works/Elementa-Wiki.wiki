@@ -2,6 +2,7 @@
 
 # 📃 Blender MCP
 
+<!-- notion-sync:body -->
 Claude 구독만으로 Blender를 조종해 3D 에셋을 만드는 연결이다. 별도 API 키가 필요 없다.
 
 저장소: [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) (MIT)
@@ -125,3 +126,4 @@ Blender를 켜고 사이드바에서 Connect to MCP server를 눌렀는지 확�
 | 금속 세공(잎·덩굴·장식), 기구·장치류, 건축 부재, 반복 패턴, 구조적 소품 | 캐릭터·생물, 손으로 조각해야 하는 유기적 형태, 사실적 인체 |
 
 한 벌 만들어 여러 곳에 재사용하는 전략이 효율적이다. 잎사귀 한 종류를 만들어 크기·회전만 바꿔 기둥 전체와 다른 소품 장식까지 돌려 쓰면 작업량이 크게 준다.
+<!-- /notion-sync:body -->

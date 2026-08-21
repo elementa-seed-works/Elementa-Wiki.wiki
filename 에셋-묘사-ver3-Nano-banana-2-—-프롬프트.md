@@ -2,6 +2,7 @@
 
 # ✨ ✅ 에셋 묘사 ver3 (Nano banana 2) — 프롬프트
 
+<!-- notion-sync:body -->
 # 빛의 방 — Nano Banana 2 프롬프트
 
 [요소 묘사 ver3](에셋-묘사-ver3-Final)의 묘사를 Nano Banana 2(Gemini 이미지 모델)에 맞춰 옮긴 것이다. SDXL용 프롬프트와 작성 방식이 다르다.
@@ -654,3 +655,4 @@ The room around it is back to its ordinary dim state, with the vine column, the 
 3. B-4b~g (여섯 상태 — 퍼즐 판정이 여기 달려 있다)
 4. A-11, A-12 (거울 계열 — 20세트가 이 하나에서 복제된다)
 5. 나머지
+<!-- /notion-sync:body -->

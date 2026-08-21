@@ -2,6 +2,7 @@
 
 # 에셋 묘사 ver1 - 컨셉 아트 모음
 
+<!-- notion-sync:body -->
 ## A-1. 방 전경 (와이드)
 
 ![image.png](assets/cc8ef45ddd8bf5e7.png)
@@ -63,3 +64,4 @@
 ![image.png](assets/b481ccec6827e342.png)
 
 ![image.png](assets/02e37a3e3ae813fc.png)
+<!-- /notion-sync:body -->

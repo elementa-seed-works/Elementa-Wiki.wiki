@@ -2,7 +2,9 @@
 
 # 📃 [2차 QA] 정채원
 
+<!-- notion-sync:body -->
 # 빛의 방
+<!-- /notion-sync:body -->
 
 ## 📂 하위 문서 1건
 
